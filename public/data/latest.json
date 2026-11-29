@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2026-11-28T20:54:47.255Z",
+  "generatedAt": "2026-11-29T10:22:17.398Z",
   "location": "Mt Hutt",
   "summary": {
     "recentSnowCm": 0,
-    "forecastSnowCm": 1,
-    "mainWindDirectionDeg": 46,
+    "forecastSnowCm": 2.9,
+    "mainWindDirectionDeg": 0,
     "avgWindKph": 5,
     "temperatureMinC": 1,
-    "temperatureMaxC": 12.6,
+    "temperatureMaxC": 15,
     "confidence": "low",
     "headline": "Limited recent snow signal; sheltered upper terrain still scores best if snow stayed cold.",
     "reasons": [
       "0 cm estimated snowfall in the last 72 hours from Open-Meteo.",
-      "Mean recent wind around 5 km/h from 46 degrees.",
-      "Forecast wind trends 4 km/h from 136 degrees over the next 72 hours.",
+      "Mean recent wind around 5 km/h from 0 degrees.",
+      "Forecast wind trends 3 km/h from 105 degrees over the next 72 hours.",
       "Terrain score favours cold upper mountain bowls, gullies, and lee-facing aspects."
     ],
-    "maxGustKph": 37,
-    "forecastWindDirectionDeg": 136,
-    "forecastAvgWindKph": 4,
+    "maxGustKph": 39,
+    "forecastWindDirectionDeg": 105,
+    "forecastAvgWindKph": 3,
     "forecastMaxGustKph": 33,
-    "forecastTemperatureMinC": -1.1,
-    "forecastTemperatureMaxC": 5.2,
-    "cloudLowPct": 1,
+    "forecastTemperatureMinC": -2.1,
+    "forecastTemperatureMaxC": 0.6,
+    "cloudLowPct": 29,
     "cloudMidPct": 0,
-    "cloudHighPct": 57,
-    "freezingLevelM": 4118,
-    "cloudMeanPct": 57,
+    "cloudHighPct": 3,
+    "freezingLevelM": 4557,
+    "cloudMeanPct": 32,
     "meltFreezeCycles": 0,
-    "recentRainMm": 4,
+    "recentRainMm": 0.6,
     "hoursAboveZero": 72,
     "hoursSinceSnow": 999,
-    "currentWindDirectionDeg": 320,
-    "currentWindKph": 7,
-    "currentGustKph": 37,
-    "currentTemperatureC": 4.8,
-    "recentFreezingLevelM": 3207,
-    "forecastFreezingLevelM": 1903,
-    "forecastRainMm": 14,
-    "forecastHoursAboveZero": 60,
-    "stormPeakSnowCm": 0.8,
-    "windDirectionSpreadDeg": 44,
+    "currentWindDirectionDeg": 329,
+    "currentWindKph": 13,
+    "currentGustKph": 63,
+    "currentTemperatureC": 8.3,
+    "recentFreezingLevelM": 3594,
+    "forecastFreezingLevelM": 1811,
+    "forecastRainMm": 17.2,
+    "forecastHoursAboveZero": 56,
+    "stormPeakSnowCm": 1.9,
+    "windDirectionSpreadDeg": 51,
     "recentTerrainSignal": {
       "basis": "modelled-last-72-hours",
       "strength": "none",
@@ -51,177 +51,9 @@
       "reason": "72 of 72 recent model hours are available; this is a modelled signal, not measured snowfall."
     },
     "stormStartAt": "2026-12-01T04:00:00.000Z",
-    "stormEndAt": "2026-12-01T05:00:00.000Z"
+    "stormEndAt": "2026-12-01T06:00:00.000Z"
   },
   "observations": [
-    {
-      "time": "2026-11-25T21:00:00.000Z",
-      "temperatureC": 3.3,
-      "snowfallCm": 0,
-      "windKph": 9.7,
-      "windDirectionDeg": 207,
-      "freezingLevelM": 1990,
-      "gustKph": 51.5,
-      "rainMm": 0.3,
-      "precipitationMm": 0.3,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-25T22:00:00.000Z",
-      "temperatureC": 3.9,
-      "snowfallCm": 0,
-      "windKph": 9.3,
-      "windDirectionDeg": 205,
-      "freezingLevelM": 2050,
-      "gustKph": 52.9,
-      "rainMm": 0.5,
-      "precipitationMm": 0.5,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-25T23:00:00.000Z",
-      "temperatureC": 3.6,
-      "snowfallCm": 0,
-      "windKph": 8.2,
-      "windDirectionDeg": 194,
-      "freezingLevelM": 2080,
-      "gustKph": 46.8,
-      "rainMm": 0.9,
-      "precipitationMm": 1,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-26T00:00:00.000Z",
-      "temperatureC": 4.1,
-      "snowfallCm": 0,
-      "windKph": 7.8,
-      "windDirectionDeg": 175,
-      "freezingLevelM": 2200,
-      "gustKph": 41,
-      "rainMm": 0.5,
-      "precipitationMm": 0.6,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-26T01:00:00.000Z",
-      "temperatureC": 4.1,
-      "snowfallCm": 0,
-      "windKph": 6.5,
-      "windDirectionDeg": 183,
-      "freezingLevelM": 2230,
-      "gustKph": 36.7,
-      "rainMm": 0.2,
-      "precipitationMm": 0.3,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-26T02:00:00.000Z",
-      "temperatureC": 5.3,
-      "snowfallCm": 0,
-      "windKph": 5.4,
-      "windDirectionDeg": 194,
-      "freezingLevelM": 2310,
-      "gustKph": 32,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-26T03:00:00.000Z",
-      "temperatureC": 6.3,
-      "snowfallCm": 0,
-      "windKph": 4.9,
-      "windDirectionDeg": 178,
-      "freezingLevelM": 2360,
-      "gustKph": 27.7,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 59
-    },
-    {
-      "time": "2026-11-26T04:00:00.000Z",
-      "temperatureC": 7.6,
-      "snowfallCm": 0,
-      "windKph": 4.9,
-      "windDirectionDeg": 152,
-      "freezingLevelM": 2480,
-      "gustKph": 24.5,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 97
-    },
-    {
-      "time": "2026-11-26T05:00:00.000Z",
-      "temperatureC": 6,
-      "snowfallCm": 0,
-      "windKph": 7.1,
-      "windDirectionDeg": 139,
-      "freezingLevelM": 2510,
-      "gustKph": 26.6,
-      "rainMm": 0,
-      "precipitationMm": 0.1,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-26T06:00:00.000Z",
-      "temperatureC": 4.2,
-      "snowfallCm": 0,
-      "windKph": 8.4,
-      "windDirectionDeg": 145,
-      "freezingLevelM": 2680,
-      "gustKph": 29.9,
-      "rainMm": 0.3,
-      "precipitationMm": 0.4,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-26T07:00:00.000Z",
-      "temperatureC": 3,
-      "snowfallCm": 0,
-      "windKph": 10.1,
-      "windDirectionDeg": 161,
-      "freezingLevelM": 2680,
-      "gustKph": 36.7,
-      "rainMm": 0.5,
-      "precipitationMm": 0.5,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-26T08:00:00.000Z",
-      "temperatureC": 2.1,
-      "snowfallCm": 0,
-      "windKph": 8.1,
-      "windDirectionDeg": 176,
-      "freezingLevelM": 2660,
-      "gustKph": 36.7,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-11-26T09:00:00.000Z",
-      "temperatureC": 1.7,
-      "snowfallCm": 0,
-      "windKph": 4.7,
-      "windDirectionDeg": 184,
-      "freezingLevelM": 2530,
-      "gustKph": 32,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 98
-    },
-    {
-      "time": "2026-11-26T10:00:00.000Z",
-      "temperatureC": 1.7,
-      "snowfallCm": 0,
-      "windKph": 3.3,
-      "windDirectionDeg": 189,
-      "freezingLevelM": 3170,
-      "gustKph": 24.5,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 100
-    },
     {
       "time": "2026-11-26T11:00:00.000Z",
       "temperatureC": 2.1,
@@ -884,986 +716,986 @@
     },
     {
       "time": "2026-11-28T18:00:00.000Z",
-      "temperatureC": 4.9,
+      "temperatureC": 4.8,
       "snowfallCm": 0,
       "windKph": 7.1,
-      "windDirectionDeg": 315,
-      "freezingLevelM": 4140,
+      "windDirectionDeg": 319,
+      "freezingLevelM": 4120,
       "gustKph": 30.2,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 68
+      "cloudPct": 59
     },
     {
       "time": "2026-11-28T19:00:00.000Z",
-      "temperatureC": 6.1,
+      "temperatureC": 6.4,
+      "snowfallCm": 0,
+      "windKph": 10,
+      "windDirectionDeg": 322,
+      "freezingLevelM": 4180,
+      "gustKph": 38.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 52
+    },
+    {
+      "time": "2026-11-28T20:00:00.000Z",
+      "temperatureC": 7.8,
+      "snowfallCm": 0,
+      "windKph": 9.7,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 4240,
+      "gustKph": 39.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 48
+    },
+    {
+      "time": "2026-11-28T21:00:00.000Z",
+      "temperatureC": 9.4,
       "snowfallCm": 0,
       "windKph": 9.6,
-      "windDirectionDeg": 322,
-      "freezingLevelM": 4200,
-      "gustKph": 36.7,
+      "windDirectionDeg": 337,
+      "freezingLevelM": 4230,
+      "gustKph": 39.6,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 55
     },
     {
-      "time": "2026-11-28T20:00:00.000Z",
-      "temperatureC": 7.6,
-      "snowfallCm": 0,
-      "windKph": 9.8,
-      "windDirectionDeg": 328,
-      "freezingLevelM": 4230,
-      "gustKph": 39.6,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 41
-    }
-  ],
-  "forecast": [
-    {
-      "time": "2026-11-28T21:00:00.000Z",
-      "temperatureC": 9.3,
-      "snowfallCm": 0,
-      "windKph": 9.7,
-      "windDirectionDeg": 335,
-      "freezingLevelM": 4230,
-      "gustKph": 40.3,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 51
-    },
-    {
       "time": "2026-11-28T22:00:00.000Z",
-      "temperatureC": 10.7,
+      "temperatureC": 10.8,
       "snowfallCm": 0,
-      "windKph": 8.8,
-      "windDirectionDeg": 332,
+      "windKph": 7.7,
+      "windDirectionDeg": 335,
       "freezingLevelM": 4260,
-      "gustKph": 40.3,
+      "gustKph": 39.2,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 75
+      "cloudPct": 48
     },
     {
       "time": "2026-11-28T23:00:00.000Z",
-      "temperatureC": 12,
+      "temperatureC": 12.1,
       "snowfallCm": 0,
-      "windKph": 6.6,
-      "windDirectionDeg": 334,
-      "freezingLevelM": 4200,
-      "gustKph": 37.8,
+      "windKph": 6.7,
+      "windDirectionDeg": 336,
+      "freezingLevelM": 4250,
+      "gustKph": 34.6,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 77
+      "cloudPct": 50
     },
     {
       "time": "2026-11-29T00:00:00.000Z",
-      "temperatureC": 13.1,
+      "temperatureC": 13.8,
       "snowfallCm": 0,
-      "windKph": 6.2,
-      "windDirectionDeg": 338,
-      "freezingLevelM": 4230,
-      "gustKph": 32,
+      "windKph": 6.1,
+      "windDirectionDeg": 2,
+      "freezingLevelM": 4310,
+      "gustKph": 31.7,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 81
     },
     {
       "time": "2026-11-29T01:00:00.000Z",
-      "temperatureC": 13.7,
+      "temperatureC": 14.6,
       "snowfallCm": 0,
-      "windKph": 6.6,
-      "windDirectionDeg": 334,
-      "freezingLevelM": 4270,
-      "gustKph": 32.4,
+      "windKph": 7.1,
+      "windDirectionDeg": 345,
+      "freezingLevelM": 4310,
+      "gustKph": 32,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 74
+      "cloudPct": 80
     },
     {
       "time": "2026-11-29T02:00:00.000Z",
-      "temperatureC": 14.1,
+      "temperatureC": 15,
       "snowfallCm": 0,
-      "windKph": 7.3,
-      "windDirectionDeg": 330,
-      "freezingLevelM": 4360,
-      "gustKph": 35.3,
+      "windKph": 7.2,
+      "windDirectionDeg": 338,
+      "freezingLevelM": 4330,
+      "gustKph": 33.1,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 54
+      "cloudPct": 40
     },
     {
       "time": "2026-11-29T03:00:00.000Z",
-      "temperatureC": 13.9,
+      "temperatureC": 14.8,
       "snowfallCm": 0,
-      "windKph": 9.1,
-      "windDirectionDeg": 324,
-      "freezingLevelM": 4470,
-      "gustKph": 40.7,
+      "windKph": 8.3,
+      "windDirectionDeg": 338,
+      "freezingLevelM": 4350,
+      "gustKph": 38.2,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 24
+      "cloudPct": 17
     },
     {
       "time": "2026-11-29T04:00:00.000Z",
-      "temperatureC": 12.8,
+      "temperatureC": 13.8,
       "snowfallCm": 0,
-      "windKph": 10,
-      "windDirectionDeg": 327,
-      "freezingLevelM": 4550,
-      "gustKph": 43.9,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 27
-    },
-    {
-      "time": "2026-11-29T05:00:00.000Z",
-      "temperatureC": 11.8,
-      "snowfallCm": 0,
-      "windKph": 10.9,
-      "windDirectionDeg": 326,
-      "freezingLevelM": 4540,
+      "windKph": 10.5,
+      "windDirectionDeg": 333,
+      "freezingLevelM": 4420,
       "gustKph": 46.1,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 9
+      "cloudPct": 23
+    },
+    {
+      "time": "2026-11-29T05:00:00.000Z",
+      "temperatureC": 12.2,
+      "snowfallCm": 0,
+      "windKph": 11.4,
+      "windDirectionDeg": 331,
+      "freezingLevelM": 4490,
+      "gustKph": 47.9,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 18
     },
     {
       "time": "2026-11-29T06:00:00.000Z",
-      "temperatureC": 10.4,
+      "temperatureC": 10,
       "snowfallCm": 0,
-      "windKph": 11.7,
-      "windDirectionDeg": 331,
-      "freezingLevelM": 4570,
-      "gustKph": 50,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 5
-    },
-    {
-      "time": "2026-11-29T07:00:00.000Z",
-      "temperatureC": 8.6,
-      "snowfallCm": 0,
-      "windKph": 11.5,
-      "windDirectionDeg": 328,
-      "freezingLevelM": 4580,
-      "gustKph": 52.2,
+      "windKph": 13.4,
+      "windDirectionDeg": 338,
+      "freezingLevelM": 4540,
+      "gustKph": 56.5,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 14
     },
     {
-      "time": "2026-11-29T08:00:00.000Z",
-      "temperatureC": 7.1,
+      "time": "2026-11-29T07:00:00.000Z",
+      "temperatureC": 8.3,
       "snowfallCm": 0,
-      "windKph": 10,
-      "windDirectionDeg": 326,
-      "freezingLevelM": 4590,
-      "gustKph": 51.8,
+      "windKph": 12.8,
+      "windDirectionDeg": 328,
+      "freezingLevelM": 4560,
+      "gustKph": 57.6,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 39
+      "cloudPct": 23
+    },
+    {
+      "time": "2026-11-29T08:00:00.000Z",
+      "temperatureC": 6.9,
+      "snowfallCm": 0,
+      "windKph": 12,
+      "windDirectionDeg": 325,
+      "freezingLevelM": 4580,
+      "gustKph": 58,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 45
     },
     {
       "time": "2026-11-29T09:00:00.000Z",
-      "temperatureC": 6.1,
+      "temperatureC": 6.4,
       "snowfallCm": 0,
-      "windKph": 11,
-      "windDirectionDeg": 328,
+      "windKph": 13.6,
+      "windDirectionDeg": 325,
       "freezingLevelM": 4590,
-      "gustKph": 55.4,
+      "gustKph": 62.6,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 53
+      "cloudPct": 41
     },
     {
       "time": "2026-11-29T10:00:00.000Z",
-      "temperatureC": 5.6,
+      "temperatureC": 5.9,
       "snowfallCm": 0,
-      "windKph": 12.7,
+      "windKph": 13.4,
       "windDirectionDeg": 325,
-      "freezingLevelM": 4570,
-      "gustKph": 64.4,
+      "freezingLevelM": 4580,
+      "gustKph": 69.5,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 50
-    },
+      "cloudPct": 48
+    }
+  ],
+  "forecast": [
     {
       "time": "2026-11-29T11:00:00.000Z",
-      "temperatureC": 5.4,
+      "temperatureC": 5.8,
       "snowfallCm": 0,
-      "windKph": 13.3,
+      "windKph": 13.9,
       "windDirectionDeg": 324,
-      "freezingLevelM": 4540,
-      "gustKph": 71.3,
+      "freezingLevelM": 4560,
+      "gustKph": 74.2,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 59
+      "cloudPct": 55
     },
     {
       "time": "2026-11-29T12:00:00.000Z",
-      "temperatureC": 5.7,
+      "temperatureC": 5.9,
       "snowfallCm": 0,
-      "windKph": 14.4,
-      "windDirectionDeg": 324,
+      "windKph": 15,
+      "windDirectionDeg": 322,
       "freezingLevelM": 4550,
-      "gustKph": 79.2,
+      "gustKph": 80.6,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 57
+      "cloudPct": 60
     },
     {
       "time": "2026-11-29T13:00:00.000Z",
-      "temperatureC": 5.8,
+      "temperatureC": 6.1,
       "snowfallCm": 0,
-      "windKph": 15.4,
-      "windDirectionDeg": 325,
+      "windKph": 15.7,
+      "windDirectionDeg": 323,
       "freezingLevelM": 4550,
-      "gustKph": 86,
+      "gustKph": 87.5,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 73
+      "cloudPct": 74
     },
     {
       "time": "2026-11-29T14:00:00.000Z",
-      "temperatureC": 6.1,
+      "temperatureC": 6.2,
       "snowfallCm": 0,
       "windKph": 16.5,
-      "windDirectionDeg": 321,
+      "windDirectionDeg": 323,
       "freezingLevelM": 4580,
-      "gustKph": 92.9,
+      "gustKph": 93.2,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 70
+      "cloudPct": 66
     },
     {
       "time": "2026-11-29T15:00:00.000Z",
-      "temperatureC": 5.8,
+      "temperatureC": 5.5,
       "snowfallCm": 0,
-      "windKph": 16.6,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 4670,
-      "gustKph": 94,
+      "windKph": 16.8,
+      "windDirectionDeg": 322,
+      "freezingLevelM": 4660,
+      "gustKph": 95.4,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 75
+      "cloudPct": 81
     },
     {
       "time": "2026-11-29T16:00:00.000Z",
-      "temperatureC": 5.5,
+      "temperatureC": 5.6,
       "snowfallCm": 0,
-      "windKph": 19.6,
-      "windDirectionDeg": 322,
-      "freezingLevelM": 4710,
-      "gustKph": 100.8,
+      "windKph": 21.7,
+      "windDirectionDeg": 323,
+      "freezingLevelM": 4700,
+      "gustKph": 106.2,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 97
+      "cloudPct": 80
     },
     {
       "time": "2026-11-29T17:00:00.000Z",
-      "temperatureC": 5.3,
+      "temperatureC": 5,
       "snowfallCm": 0,
-      "windKph": 22.5,
+      "windKph": 22.4,
       "windDirectionDeg": 325,
-      "freezingLevelM": 4720,
-      "gustKph": 109.8,
+      "freezingLevelM": 4770,
+      "gustKph": 110.5,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 98
     },
     {
       "time": "2026-11-29T18:00:00.000Z",
-      "temperatureC": 5.4,
+      "temperatureC": 5.3,
       "snowfallCm": 0,
-      "windKph": 23.6,
-      "windDirectionDeg": 328,
+      "windKph": 22.8,
+      "windDirectionDeg": 329,
       "freezingLevelM": 4760,
-      "gustKph": 115.2,
+      "gustKph": 112.3,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 87
+      "cloudPct": 84
     },
     {
       "time": "2026-11-29T19:00:00.000Z",
-      "temperatureC": 6.1,
+      "temperatureC": 6,
       "snowfallCm": 0,
-      "windKph": 22.6,
-      "windDirectionDeg": 331,
+      "windKph": 21,
+      "windDirectionDeg": 326,
       "freezingLevelM": 4760,
-      "gustKph": 115.9,
+      "gustKph": 112.3,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 84
     },
     {
       "time": "2026-11-29T20:00:00.000Z",
-      "temperatureC": 7.2,
+      "temperatureC": 7.1,
       "snowfallCm": 0,
-      "windKph": 27.3,
+      "windKph": 26.5,
       "windDirectionDeg": 327,
-      "freezingLevelM": 4660,
-      "gustKph": 124.9,
+      "freezingLevelM": 4710,
+      "gustKph": 124.6,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 93
+      "cloudPct": 95
     },
     {
       "time": "2026-11-29T21:00:00.000Z",
-      "temperatureC": 8.3,
+      "temperatureC": 8.4,
       "snowfallCm": 0,
-      "windKph": 33.5,
-      "windDirectionDeg": 328,
-      "freezingLevelM": 4610,
-      "gustKph": 137.9,
+      "windKph": 32.2,
+      "windDirectionDeg": 326,
+      "freezingLevelM": 4650,
+      "gustKph": 139,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 93
+      "cloudPct": 95
     },
     {
       "time": "2026-11-29T22:00:00.000Z",
-      "temperatureC": 8.9,
+      "temperatureC": 8.6,
       "snowfallCm": 0,
-      "windKph": 33.5,
-      "windDirectionDeg": 330,
-      "freezingLevelM": 4580,
-      "gustKph": 141.8,
+      "windKph": 37.3,
+      "windDirectionDeg": 326,
+      "freezingLevelM": 4610,
+      "gustKph": 153.7,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 93
+      "cloudPct": 98
     },
     {
       "time": "2026-11-29T23:00:00.000Z",
-      "temperatureC": 9.2,
+      "temperatureC": 9.3,
       "snowfallCm": 0,
-      "windKph": 33,
-      "windDirectionDeg": 330,
-      "freezingLevelM": 4550,
-      "gustKph": 144.4,
+      "windKph": 38.6,
+      "windDirectionDeg": 327,
+      "freezingLevelM": 4580,
+      "gustKph": 157,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 99
+      "cloudPct": 100
     },
     {
       "time": "2026-11-30T00:00:00.000Z",
-      "temperatureC": 9.7,
+      "temperatureC": 9.3,
       "snowfallCm": 0,
-      "windKph": 32.8,
-      "windDirectionDeg": 327,
-      "freezingLevelM": 4530,
-      "gustKph": 145.4,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
+      "windKph": 33.8,
+      "windDirectionDeg": 332,
+      "freezingLevelM": 4610,
+      "gustKph": 156.2,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
       "cloudPct": 100
     },
     {
       "time": "2026-11-30T01:00:00.000Z",
-      "temperatureC": 9.5,
+      "temperatureC": 8.5,
       "snowfallCm": 0,
-      "windKph": 33.2,
-      "windDirectionDeg": 328,
-      "freezingLevelM": 4390,
-      "gustKph": 146.2,
-      "rainMm": 0.3,
-      "precipitationMm": 0.3,
+      "windKph": 25.5,
+      "windDirectionDeg": 338,
+      "freezingLevelM": 4540,
+      "gustKph": 142.6,
+      "rainMm": 1.2,
+      "precipitationMm": 1.2,
       "cloudPct": 100
     },
     {
       "time": "2026-11-30T02:00:00.000Z",
-      "temperatureC": 8.5,
+      "temperatureC": 8.9,
       "snowfallCm": 0,
-      "windKph": 27,
-      "windDirectionDeg": 329,
-      "freezingLevelM": 4040,
-      "gustKph": 142.6,
-      "rainMm": 1.3,
-      "precipitationMm": 1.3,
+      "windKph": 18.4,
+      "windDirectionDeg": 333,
+      "freezingLevelM": 3670,
+      "gustKph": 121.3,
+      "rainMm": 2.7,
+      "precipitationMm": 2.7,
       "cloudPct": 100
     },
     {
       "time": "2026-11-30T03:00:00.000Z",
       "temperatureC": 9.2,
       "snowfallCm": 0,
-      "windKph": 20.3,
-      "windDirectionDeg": 328,
-      "freezingLevelM": 3620,
-      "gustKph": 127.8,
-      "rainMm": 2.2,
-      "precipitationMm": 2.2,
+      "windKph": 22.1,
+      "windDirectionDeg": 334,
+      "freezingLevelM": 3470,
+      "gustKph": 113,
+      "rainMm": 2.9,
+      "precipitationMm": 2.9,
       "cloudPct": 100
     },
     {
       "time": "2026-11-30T04:00:00.000Z",
-      "temperatureC": 9.1,
+      "temperatureC": 9.8,
       "snowfallCm": 0,
-      "windKph": 19.7,
-      "windDirectionDeg": 339,
-      "freezingLevelM": 3500,
-      "gustKph": 104.8,
-      "rainMm": 3.8,
-      "precipitationMm": 3.8,
+      "windKph": 23,
+      "windDirectionDeg": 326,
+      "freezingLevelM": 3370,
+      "gustKph": 117.4,
+      "rainMm": 2.1,
+      "precipitationMm": 2.1,
       "cloudPct": 100
     },
     {
       "time": "2026-11-30T05:00:00.000Z",
-      "temperatureC": 9.1,
+      "temperatureC": 9.8,
       "snowfallCm": 0,
-      "windKph": 20.8,
-      "windDirectionDeg": 338,
-      "freezingLevelM": 3690,
-      "gustKph": 104.4,
-      "rainMm": 3.4,
-      "precipitationMm": 3.4,
+      "windKph": 21.2,
+      "windDirectionDeg": 319,
+      "freezingLevelM": 3650,
+      "gustKph": 120.2,
+      "rainMm": 2,
+      "precipitationMm": 2,
       "cloudPct": 100
     },
     {
       "time": "2026-11-30T06:00:00.000Z",
-      "temperatureC": 9.4,
+      "temperatureC": 9.6,
       "snowfallCm": 0,
-      "windKph": 22.5,
-      "windDirectionDeg": 337,
-      "freezingLevelM": 3620,
-      "gustKph": 112.3,
-      "rainMm": 0.9,
-      "precipitationMm": 0.9,
-      "cloudPct": 98
+      "windKph": 21.4,
+      "windDirectionDeg": 318,
+      "freezingLevelM": 3650,
+      "gustKph": 121.3,
+      "rainMm": 1,
+      "precipitationMm": 1,
+      "cloudPct": 91
     },
     {
       "time": "2026-11-30T07:00:00.000Z",
-      "temperatureC": 9.6,
+      "temperatureC": 9.5,
       "snowfallCm": 0,
-      "windKph": 15.3,
-      "windDirectionDeg": 330,
-      "freezingLevelM": 3980,
-      "gustKph": 111.6,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 98
+      "windKph": 19.8,
+      "windDirectionDeg": 309,
+      "freezingLevelM": 3270,
+      "gustKph": 120.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 80
     },
     {
       "time": "2026-11-30T08:00:00.000Z",
       "temperatureC": 8.7,
       "snowfallCm": 0,
-      "windKph": 7.8,
-      "windDirectionDeg": 318,
-      "freezingLevelM": 3960,
-      "gustKph": 100.8,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 95
+      "windKph": 15.5,
+      "windDirectionDeg": 313,
+      "freezingLevelM": 3760,
+      "gustKph": 115.2,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 97
     },
     {
       "time": "2026-11-30T09:00:00.000Z",
-      "temperatureC": 7.8,
+      "temperatureC": 8.3,
       "snowfallCm": 0,
-      "windKph": 7,
-      "windDirectionDeg": 316,
-      "freezingLevelM": 3940,
-      "gustKph": 80.3,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 98
+      "windKph": 10,
+      "windDirectionDeg": 309,
+      "freezingLevelM": 3740,
+      "gustKph": 105.1,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 85
     },
     {
       "time": "2026-11-30T10:00:00.000Z",
       "temperatureC": 7.7,
       "snowfallCm": 0,
-      "windKph": 6.8,
-      "windDirectionDeg": 320,
-      "freezingLevelM": 3870,
-      "gustKph": 72.7,
+      "windKph": 10.7,
+      "windDirectionDeg": 307,
+      "freezingLevelM": 3490,
+      "gustKph": 93.2,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 98
+      "cloudPct": 45
     },
     {
       "time": "2026-11-30T11:00:00.000Z",
-      "temperatureC": 7.3,
+      "temperatureC": 6.2,
       "snowfallCm": 0,
-      "windKph": 9.8,
-      "windDirectionDeg": 322,
-      "freezingLevelM": 3450,
-      "gustKph": 82.8,
+      "windKph": 10.3,
+      "windDirectionDeg": 316,
+      "freezingLevelM": 3320,
+      "gustKph": 92.5,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 71
+      "cloudPct": 60
     },
     {
       "time": "2026-11-30T12:00:00.000Z",
       "temperatureC": 6.3,
       "snowfallCm": 0,
-      "windKph": 13.1,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 3240,
-      "gustKph": 91.8,
+      "windKph": 14.2,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 3010,
+      "gustKph": 96.5,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 66
+      "cloudPct": 93
     },
     {
       "time": "2026-11-30T13:00:00.000Z",
-      "temperatureC": 6.3,
+      "temperatureC": 6,
       "snowfallCm": 0,
-      "windKph": 16.4,
+      "windKph": 16.6,
       "windDirectionDeg": 324,
-      "freezingLevelM": 2980,
-      "gustKph": 97.2,
+      "freezingLevelM": 2860,
+      "gustKph": 97.9,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 98
+      "cloudPct": 85
     },
     {
       "time": "2026-11-30T14:00:00.000Z",
-      "temperatureC": 6.1,
+      "temperatureC": 5.2,
       "snowfallCm": 0,
-      "windKph": 14.5,
-      "windDirectionDeg": 325,
-      "freezingLevelM": 2710,
-      "gustKph": 96.1,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 90
+      "windKph": 16.1,
+      "windDirectionDeg": 321,
+      "freezingLevelM": 2610,
+      "gustKph": 95,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 99
     },
     {
       "time": "2026-11-30T15:00:00.000Z",
-      "temperatureC": 5.7,
+      "temperatureC": 4.8,
       "snowfallCm": 0,
-      "windKph": 12.7,
-      "windDirectionDeg": 322,
-      "freezingLevelM": 2430,
-      "gustKph": 84.6,
-      "rainMm": 0.4,
-      "precipitationMm": 0.4,
-      "cloudPct": 55
+      "windKph": 12,
+      "windDirectionDeg": 327,
+      "freezingLevelM": 2370,
+      "gustKph": 87.1,
+      "rainMm": 0.9,
+      "precipitationMm": 0.9,
+      "cloudPct": 98
     },
     {
       "time": "2026-11-30T16:00:00.000Z",
-      "temperatureC": 4.7,
+      "temperatureC": 4.8,
       "snowfallCm": 0,
-      "windKph": 10.3,
-      "windDirectionDeg": 322,
+      "windKph": 12.2,
+      "windDirectionDeg": 332,
       "freezingLevelM": 2230,
-      "gustKph": 82.1,
-      "rainMm": 0.3,
-      "precipitationMm": 0.3,
-      "cloudPct": 27
+      "gustKph": 76.3,
+      "rainMm": 0.4,
+      "precipitationMm": 0.4,
+      "cloudPct": 93
     },
     {
       "time": "2026-11-30T17:00:00.000Z",
-      "temperatureC": 3.8,
+      "temperatureC": 4.2,
       "snowfallCm": 0,
-      "windKph": 7.2,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 2120,
-      "gustKph": 73.4,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 22
+      "windKph": 8.3,
+      "windDirectionDeg": 326,
+      "freezingLevelM": 2170,
+      "gustKph": 72.4,
+      "rainMm": 0.4,
+      "precipitationMm": 0.4,
+      "cloudPct": 88
     },
     {
       "time": "2026-11-30T18:00:00.000Z",
-      "temperatureC": 5,
+      "temperatureC": 4.7,
       "snowfallCm": 0,
-      "windKph": 7.6,
-      "windDirectionDeg": 329,
-      "freezingLevelM": 2080,
-      "gustKph": 59.8,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 23
+      "windKph": 10,
+      "windDirectionDeg": 337,
+      "freezingLevelM": 2120,
+      "gustKph": 61.2,
+      "rainMm": 0.1,
+      "precipitationMm": 0.3,
+      "cloudPct": 72
     },
     {
       "time": "2026-11-30T19:00:00.000Z",
-      "temperatureC": 4.5,
+      "temperatureC": 5.2,
       "snowfallCm": 0,
-      "windKph": 5.7,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 2040,
-      "gustKph": 47.2,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 16
+      "windKph": 6.4,
+      "windDirectionDeg": 338,
+      "freezingLevelM": 2060,
+      "gustKph": 54.7,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 48
     },
     {
       "time": "2026-11-30T20:00:00.000Z",
-      "temperatureC": 5.3,
+      "temperatureC": 5,
       "snowfallCm": 0,
-      "windKph": 7.5,
-      "windDirectionDeg": 327,
-      "freezingLevelM": 1990,
-      "gustKph": 50,
+      "windKph": 4.9,
+      "windDirectionDeg": 270,
+      "freezingLevelM": 1980,
+      "gustKph": 38.5,
       "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 30
+      "precipitationMm": 0.3,
+      "cloudPct": 38
     },
     {
       "time": "2026-11-30T21:00:00.000Z",
-      "temperatureC": 5.9,
+      "temperatureC": 5.2,
       "snowfallCm": 0,
-      "windKph": 8.2,
-      "windDirectionDeg": 306,
-      "freezingLevelM": 1980,
-      "gustKph": 50,
+      "windKph": 1,
+      "windDirectionDeg": 211,
+      "freezingLevelM": 1960,
+      "gustKph": 36,
       "rainMm": 0,
-      "precipitationMm": 0.1,
-      "cloudPct": 32
+      "precipitationMm": 0.2,
+      "cloudPct": 68
     },
     {
       "time": "2026-11-30T22:00:00.000Z",
-      "temperatureC": 5.7,
+      "temperatureC": 4.6,
       "snowfallCm": 0,
-      "windKph": 6.4,
-      "windDirectionDeg": 299,
-      "freezingLevelM": 1970,
-      "gustKph": 47.2,
+      "windKph": 2.4,
+      "windDirectionDeg": 99,
+      "freezingLevelM": 1890,
+      "gustKph": 25.6,
       "rainMm": 0,
-      "precipitationMm": 0.1,
-      "cloudPct": 25
+      "precipitationMm": 0.2,
+      "cloudPct": 99
     },
     {
       "time": "2026-11-30T23:00:00.000Z",
-      "temperatureC": 5.6,
+      "temperatureC": 2.2,
       "snowfallCm": 0,
-      "windKph": 3.9,
-      "windDirectionDeg": 283,
-      "freezingLevelM": 1940,
-      "gustKph": 41.4,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 89
+      "windKph": 5.3,
+      "windDirectionDeg": 142,
+      "freezingLevelM": 1860,
+      "gustKph": 24.8,
+      "rainMm": 0.4,
+      "precipitationMm": 1.9,
+      "cloudPct": 100
     },
     {
       "time": "2026-12-01T00:00:00.000Z",
-      "temperatureC": 5.2,
+      "temperatureC": 1.7,
       "snowfallCm": 0,
-      "windKph": 4.6,
-      "windDirectionDeg": 252,
-      "freezingLevelM": 1950,
-      "gustKph": 38.2,
-      "rainMm": 0.1,
-      "precipitationMm": 0.3,
-      "cloudPct": 84
+      "windKph": 6,
+      "windDirectionDeg": 127,
+      "freezingLevelM": 1910,
+      "gustKph": 26.6,
+      "rainMm": 0.3,
+      "precipitationMm": 1.3,
+      "cloudPct": 100
     },
     {
       "time": "2026-12-01T01:00:00.000Z",
-      "temperatureC": 5.2,
+      "temperatureC": 0.6,
       "snowfallCm": 0,
-      "windKph": 3.3,
-      "windDirectionDeg": 174,
+      "windKph": 8.1,
+      "windDirectionDeg": 148,
       "freezingLevelM": 1930,
-      "gustKph": 35.6,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 14
+      "gustKph": 30.6,
+      "rainMm": 0.7,
+      "precipitationMm": 2.7,
+      "cloudPct": 100
     },
     {
       "time": "2026-12-01T02:00:00.000Z",
-      "temperatureC": 4.2,
+      "temperatureC": 0.2,
       "snowfallCm": 0,
-      "windKph": 6.7,
-      "windDirectionDeg": 164,
-      "freezingLevelM": 1930,
-      "gustKph": 33.1,
-      "rainMm": 0,
-      "precipitationMm": 1.4,
-      "cloudPct": 95
+      "windKph": 3.3,
+      "windDirectionDeg": 131,
+      "freezingLevelM": 1950,
+      "gustKph": 30.6,
+      "rainMm": 0.7,
+      "precipitationMm": 2.9,
+      "cloudPct": 100
     },
     {
       "time": "2026-12-01T03:00:00.000Z",
-      "temperatureC": 1.2,
+      "temperatureC": 0,
       "snowfallCm": 0,
-      "windKph": 7.8,
-      "windDirectionDeg": 134,
-      "freezingLevelM": 1920,
-      "gustKph": 33.1,
-      "rainMm": 0.3,
-      "precipitationMm": 2.6,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-01T04:00:00.000Z",
-      "temperatureC": -1.1,
-      "snowfallCm": 0.84,
-      "windKph": 4.8,
-      "windDirectionDeg": 143,
-      "freezingLevelM": 1930,
-      "gustKph": 31.7,
-      "rainMm": 0,
-      "precipitationMm": 2.8,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-01T05:00:00.000Z",
-      "temperatureC": -0.8,
-      "snowfallCm": 0.14,
-      "windKph": 2.4,
-      "windDirectionDeg": 36,
-      "freezingLevelM": 1810,
-      "gustKph": 27.4,
+      "windKph": 6.4,
+      "windDirectionDeg": 135,
+      "freezingLevelM": 1950,
+      "gustKph": 25.2,
       "rainMm": 0.2,
       "precipitationMm": 0.5,
       "cloudPct": 100
     },
     {
+      "time": "2026-12-01T04:00:00.000Z",
+      "temperatureC": -0.8,
+      "snowfallCm": 0.77,
+      "windKph": 8.1,
+      "windDirectionDeg": 151,
+      "freezingLevelM": 1900,
+      "gustKph": 32.8,
+      "rainMm": 0,
+      "precipitationMm": 2.6,
+      "cloudPct": 100
+    },
+    {
+      "time": "2026-12-01T05:00:00.000Z",
+      "temperatureC": -1.7,
+      "snowfallCm": 1.89,
+      "windKph": 0.7,
+      "windDirectionDeg": 90,
+      "freezingLevelM": 1800,
+      "gustKph": 32.8,
+      "rainMm": 0,
+      "precipitationMm": 3.7,
+      "cloudPct": 100
+    },
+    {
       "time": "2026-12-01T06:00:00.000Z",
-      "temperatureC": 0.5,
-      "snowfallCm": 0,
-      "windKph": 1.8,
-      "windDirectionDeg": 225,
-      "freezingLevelM": 1770,
-      "gustKph": 16.9,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 98
+      "temperatureC": -1.6,
+      "snowfallCm": 0.28,
+      "windKph": 2.9,
+      "windDirectionDeg": 300,
+      "freezingLevelM": 1660,
+      "gustKph": 23.8,
+      "rainMm": 0,
+      "precipitationMm": 0.8,
+      "cloudPct": 100
     },
     {
       "time": "2026-12-01T07:00:00.000Z",
-      "temperatureC": 0.5,
+      "temperatureC": -1,
       "snowfallCm": 0,
-      "windKph": 0.9,
-      "windDirectionDeg": 307,
-      "freezingLevelM": 1690,
-      "gustKph": 18,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 43
+      "windKph": 1.9,
+      "windDirectionDeg": 331,
+      "freezingLevelM": 1480,
+      "gustKph": 19.1,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 50
     },
     {
       "time": "2026-12-01T08:00:00.000Z",
-      "temperatureC": -0.3,
+      "temperatureC": -2.1,
       "snowfallCm": 0,
-      "windKph": 1.3,
-      "windDirectionDeg": 352,
-      "freezingLevelM": 1700,
-      "gustKph": 14.4,
+      "windKph": 3.2,
+      "windDirectionDeg": 344,
+      "freezingLevelM": 1680,
+      "gustKph": 17.3,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 9
+      "cloudPct": 32
     },
     {
       "time": "2026-12-01T09:00:00.000Z",
-      "temperatureC": -0.8,
+      "temperatureC": -2.5,
       "snowfallCm": 0,
-      "windKph": 0.4,
-      "windDirectionDeg": 297,
-      "freezingLevelM": 1740,
-      "gustKph": 13,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 5
-    },
-    {
-      "time": "2026-12-01T10:00:00.000Z",
-      "temperatureC": -1.1,
-      "snowfallCm": 0,
-      "windKph": 1,
-      "windDirectionDeg": 329,
-      "freezingLevelM": 1720,
-      "gustKph": 13.3,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 3
-    },
-    {
-      "time": "2026-12-01T11:00:00.000Z",
-      "temperatureC": -1.2,
-      "snowfallCm": 0,
-      "windKph": 3.1,
-      "windDirectionDeg": 324,
-      "freezingLevelM": 1670,
-      "gustKph": 19.4,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 1
-    },
-    {
-      "time": "2026-12-01T12:00:00.000Z",
-      "temperatureC": -0.9,
-      "snowfallCm": 0,
-      "windKph": 3.2,
-      "windDirectionDeg": 308,
-      "freezingLevelM": 1620,
-      "gustKph": 20.9,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 0
-    },
-    {
-      "time": "2026-12-01T13:00:00.000Z",
-      "temperatureC": -0.8,
-      "snowfallCm": 0,
-      "windKph": 3.7,
-      "windDirectionDeg": 305,
-      "freezingLevelM": 1610,
-      "gustKph": 21.6,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 0
-    },
-    {
-      "time": "2026-12-01T14:00:00.000Z",
-      "temperatureC": -1.3,
-      "snowfallCm": 0,
-      "windKph": 4.6,
-      "windDirectionDeg": 309,
-      "freezingLevelM": 1650,
-      "gustKph": 24.1,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 2
-    },
-    {
-      "time": "2026-12-01T15:00:00.000Z",
-      "temperatureC": -1.8,
-      "snowfallCm": 0,
-      "windKph": 5.1,
-      "windDirectionDeg": 309,
-      "freezingLevelM": 1630,
-      "gustKph": 26.6,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 2
-    },
-    {
-      "time": "2026-12-01T16:00:00.000Z",
-      "temperatureC": -2.1,
-      "snowfallCm": 0,
-      "windKph": 5.5,
-      "windDirectionDeg": 308,
-      "freezingLevelM": 1630,
-      "gustKph": 29.5,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 3
-    },
-    {
-      "time": "2026-12-01T17:00:00.000Z",
-      "temperatureC": -2.2,
-      "snowfallCm": 0,
-      "windKph": 5.9,
-      "windDirectionDeg": 310,
-      "freezingLevelM": 2070,
-      "gustKph": 30.6,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 2
-    },
-    {
-      "time": "2026-12-01T18:00:00.000Z",
-      "temperatureC": 0.2,
-      "snowfallCm": 0,
-      "windKph": 9.9,
-      "windDirectionDeg": 312,
-      "freezingLevelM": 2190,
-      "gustKph": 34.2,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 19
-    },
-    {
-      "time": "2026-12-01T19:00:00.000Z",
-      "temperatureC": 2.4,
-      "snowfallCm": 0,
-      "windKph": 10.3,
-      "windDirectionDeg": 319,
-      "freezingLevelM": 2290,
-      "gustKph": 37.1,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 29
-    },
-    {
-      "time": "2026-12-01T20:00:00.000Z",
-      "temperatureC": 4.6,
-      "snowfallCm": 0,
-      "windKph": 10.5,
-      "windDirectionDeg": 327,
-      "freezingLevelM": 2380,
-      "gustKph": 39.2,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 24
-    },
-    {
-      "time": "2026-12-01T21:00:00.000Z",
-      "temperatureC": 6.5,
-      "snowfallCm": 0,
-      "windKph": 11,
-      "windDirectionDeg": 336,
-      "freezingLevelM": 2480,
-      "gustKph": 41.4,
+      "windKph": 2.9,
+      "windDirectionDeg": 313,
+      "freezingLevelM": 1760,
+      "gustKph": 19.1,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 41
     },
     {
-      "time": "2026-12-01T22:00:00.000Z",
-      "temperatureC": 8,
+      "time": "2026-12-01T10:00:00.000Z",
+      "temperatureC": -3.1,
       "snowfallCm": 0,
-      "windKph": 11.6,
-      "windDirectionDeg": 332,
-      "freezingLevelM": 2570,
-      "gustKph": 45,
+      "windKph": 4,
+      "windDirectionDeg": 297,
+      "freezingLevelM": 1710,
+      "gustKph": 20.5,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 25
+      "cloudPct": 54
     },
     {
-      "time": "2026-12-01T23:00:00.000Z",
-      "temperatureC": 9.3,
+      "time": "2026-12-01T11:00:00.000Z",
+      "temperatureC": -3.8,
       "snowfallCm": 0,
-      "windKph": 12.2,
-      "windDirectionDeg": 334,
-      "freezingLevelM": 2660,
-      "gustKph": 49.3,
+      "windKph": 4.3,
+      "windDirectionDeg": 294,
+      "freezingLevelM": 1700,
+      "gustKph": 22.7,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 66
+      "cloudPct": 60
     },
     {
-      "time": "2026-12-02T00:00:00.000Z",
-      "temperatureC": 9.3,
+      "time": "2026-12-01T12:00:00.000Z",
+      "temperatureC": -4.1,
       "snowfallCm": 0,
-      "windKph": 12.3,
-      "windDirectionDeg": 335,
-      "freezingLevelM": 2750,
-      "gustKph": 49.7,
+      "windKph": 4.2,
+      "windDirectionDeg": 290,
+      "freezingLevelM": 1660,
+      "gustKph": 23.8,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 68
+      "cloudPct": 60
     },
     {
-      "time": "2026-12-02T01:00:00.000Z",
-      "temperatureC": 9.7,
+      "time": "2026-12-01T13:00:00.000Z",
+      "temperatureC": -4.1,
       "snowfallCm": 0,
-      "windKph": 11.2,
-      "windDirectionDeg": 334,
-      "freezingLevelM": 2910,
-      "gustKph": 49.7,
+      "windKph": 3.9,
+      "windDirectionDeg": 286,
+      "freezingLevelM": 1610,
+      "gustKph": 23,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 60
+    },
+    {
+      "time": "2026-12-01T14:00:00.000Z",
+      "temperatureC": -4.4,
+      "snowfallCm": 0,
+      "windKph": 3.6,
+      "windDirectionDeg": 290,
+      "freezingLevelM": 1640,
+      "gustKph": 22.3,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 59
+    },
+    {
+      "time": "2026-12-01T15:00:00.000Z",
+      "temperatureC": -4.5,
+      "snowfallCm": 0,
+      "windKph": 4.4,
+      "windDirectionDeg": 289,
+      "freezingLevelM": 1740,
+      "gustKph": 23.8,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 55
     },
     {
-      "time": "2026-12-02T02:00:00.000Z",
-      "temperatureC": 10.2,
+      "time": "2026-12-01T16:00:00.000Z",
+      "temperatureC": -4.5,
       "snowfallCm": 0,
-      "windKph": 10.9,
-      "windDirectionDeg": 336,
-      "freezingLevelM": 3070,
-      "gustKph": 46.1,
+      "windKph": 4.8,
+      "windDirectionDeg": 295,
+      "freezingLevelM": 1940,
+      "gustKph": 25.9,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 67
+      "cloudPct": 55
+    },
+    {
+      "time": "2026-12-01T17:00:00.000Z",
+      "temperatureC": -4.3,
+      "snowfallCm": 0,
+      "windKph": 5.4,
+      "windDirectionDeg": 300,
+      "freezingLevelM": 2120,
+      "gustKph": 29.5,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 52
+    },
+    {
+      "time": "2026-12-01T18:00:00.000Z",
+      "temperatureC": -2.4,
+      "snowfallCm": 0,
+      "windKph": 9.9,
+      "windDirectionDeg": 307,
+      "freezingLevelM": 2290,
+      "gustKph": 34.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 36
+    },
+    {
+      "time": "2026-12-01T19:00:00.000Z",
+      "temperatureC": 0.8,
+      "snowfallCm": 0,
+      "windKph": 10.3,
+      "windDirectionDeg": 319,
+      "freezingLevelM": 2380,
+      "gustKph": 37.1,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 15
+    },
+    {
+      "time": "2026-12-01T20:00:00.000Z",
+      "temperatureC": 2.7,
+      "snowfallCm": 0,
+      "windKph": 10.9,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 2490,
+      "gustKph": 40,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 20
+    },
+    {
+      "time": "2026-12-01T21:00:00.000Z",
+      "temperatureC": 4.8,
+      "snowfallCm": 0,
+      "windKph": 10.9,
+      "windDirectionDeg": 327,
+      "freezingLevelM": 2580,
+      "gustKph": 41.4,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 30
+    },
+    {
+      "time": "2026-12-01T22:00:00.000Z",
+      "temperatureC": 6.8,
+      "snowfallCm": 0,
+      "windKph": 11.8,
+      "windDirectionDeg": 327,
+      "freezingLevelM": 2810,
+      "gustKph": 46.4,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 95
+    },
+    {
+      "time": "2026-12-01T23:00:00.000Z",
+      "temperatureC": 7.1,
+      "snowfallCm": 0,
+      "windKph": 13,
+      "windDirectionDeg": 333,
+      "freezingLevelM": 3060,
+      "gustKph": 51.1,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 98
+    },
+    {
+      "time": "2026-12-02T00:00:00.000Z",
+      "temperatureC": 7.1,
+      "snowfallCm": 0,
+      "windKph": 13.4,
+      "windDirectionDeg": 334,
+      "freezingLevelM": 3170,
+      "gustKph": 52.9,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 65
+    },
+    {
+      "time": "2026-12-02T01:00:00.000Z",
+      "temperatureC": 9,
+      "snowfallCm": 0,
+      "windKph": 13,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 3160,
+      "gustKph": 54.7,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 80
+    },
+    {
+      "time": "2026-12-02T02:00:00.000Z",
+      "temperatureC": 9.8,
+      "snowfallCm": 0,
+      "windKph": 12.4,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 3100,
+      "gustKph": 52.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 97
     },
     {
       "time": "2026-12-02T03:00:00.000Z",
-      "temperatureC": 10.4,
+      "temperatureC": 9,
       "snowfallCm": 0,
-      "windKph": 11.1,
-      "windDirectionDeg": 340,
-      "freezingLevelM": 3230,
-      "gustKph": 44.6,
+      "windKph": 12,
+      "windDirectionDeg": 330,
+      "freezingLevelM": 3080,
+      "gustKph": 51.1,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 77
@@ -1872,1129 +1704,1321 @@
       "time": "2026-12-02T04:00:00.000Z",
       "temperatureC": 9.7,
       "snowfallCm": 0,
-      "windKph": 12.2,
-      "windDirectionDeg": 338,
-      "freezingLevelM": 3350,
-      "gustKph": 48.2,
+      "windKph": 13.7,
+      "windDirectionDeg": 332,
+      "freezingLevelM": 3110,
+      "gustKph": 54.4,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 91
+      "cloudPct": 82
     },
     {
       "time": "2026-12-02T05:00:00.000Z",
-      "temperatureC": 9.2,
+      "temperatureC": 8.6,
       "snowfallCm": 0,
-      "windKph": 12.9,
+      "windKph": 13.1,
       "windDirectionDeg": 335,
-      "freezingLevelM": 3480,
-      "gustKph": 48.6,
+      "freezingLevelM": 3230,
+      "gustKph": 54.7,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 72
+      "cloudPct": 71
     },
     {
       "time": "2026-12-02T06:00:00.000Z",
-      "temperatureC": 8.6,
+      "temperatureC": 7.8,
       "snowfallCm": 0,
-      "windKph": 12.6,
-      "windDirectionDeg": 335,
-      "freezingLevelM": 3600,
-      "gustKph": 48.2,
+      "windKph": 13,
+      "windDirectionDeg": 336,
+      "freezingLevelM": 3400,
+      "gustKph": 54,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 45
+      "cloudPct": 66
     },
     {
       "time": "2026-12-02T07:00:00.000Z",
-      "temperatureC": 7.4,
+      "temperatureC": 6.5,
       "snowfallCm": 0,
-      "windKph": 11.7,
-      "windDirectionDeg": 331,
-      "freezingLevelM": 3690,
-      "gustKph": 47.9,
+      "windKph": 13.5,
+      "windDirectionDeg": 337,
+      "freezingLevelM": 3510,
+      "gustKph": 59,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 51
+      "cloudPct": 73
     },
     {
       "time": "2026-12-02T08:00:00.000Z",
-      "temperatureC": 6,
+      "temperatureC": 5.1,
       "snowfallCm": 0,
-      "windKph": 10.5,
-      "windDirectionDeg": 327,
-      "freezingLevelM": 3790,
-      "gustKph": 47.2,
+      "windKph": 11.3,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 3630,
+      "gustKph": 62.3,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 65
+      "cloudPct": 94
     },
     {
       "time": "2026-12-02T09:00:00.000Z",
       "temperatureC": 4.9,
       "snowfallCm": 0,
-      "windKph": 9.9,
+      "windKph": 13.5,
       "windDirectionDeg": 323,
-      "freezingLevelM": 3880,
-      "gustKph": 48.2,
+      "freezingLevelM": 3740,
+      "gustKph": 69.8,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 77
+      "cloudPct": 98
     },
     {
       "time": "2026-12-02T10:00:00.000Z",
       "temperatureC": 4.3,
       "snowfallCm": 0,
-      "windKph": 10.5,
+      "windKph": 15.4,
       "windDirectionDeg": 322,
-      "freezingLevelM": 3890,
-      "gustKph": 52.6,
+      "freezingLevelM": 3750,
+      "gustKph": 79.9,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 85
+      "cloudPct": 98
     },
     {
       "time": "2026-12-02T11:00:00.000Z",
-      "temperatureC": 4.1,
+      "temperatureC": 4.2,
       "snowfallCm": 0,
-      "windKph": 11.8,
-      "windDirectionDeg": 324,
-      "freezingLevelM": 3890,
-      "gustKph": 58.7,
+      "windKph": 17.9,
+      "windDirectionDeg": 326,
+      "freezingLevelM": 3760,
+      "gustKph": 94,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 92
+      "cloudPct": 96
     },
     {
       "time": "2026-12-02T12:00:00.000Z",
-      "temperatureC": 3.9,
+      "temperatureC": 4.4,
       "snowfallCm": 0,
-      "windKph": 13.1,
-      "windDirectionDeg": 324,
-      "freezingLevelM": 3900,
-      "gustKph": 65.9,
+      "windKph": 23.4,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 3770,
+      "gustKph": 112.7,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 97
+      "cloudPct": 98
     },
     {
       "time": "2026-12-02T13:00:00.000Z",
-      "temperatureC": 3.7,
+      "temperatureC": 4.6,
       "snowfallCm": 0,
-      "windKph": 14.3,
-      "windDirectionDeg": 324,
-      "freezingLevelM": 3850,
-      "gustKph": 74.5,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 99
-    },
-    {
-      "time": "2026-12-02T14:00:00.000Z",
-      "temperatureC": 3.6,
-      "snowfallCm": 0,
-      "windKph": 15.8,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 3790,
-      "gustKph": 84.6,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 98
-    },
-    {
-      "time": "2026-12-02T15:00:00.000Z",
-      "temperatureC": 3.8,
-      "snowfallCm": 0,
-      "windKph": 17.5,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 3740,
-      "gustKph": 94.3,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 98
-    },
-    {
-      "time": "2026-12-02T16:00:00.000Z",
-      "temperatureC": 4.2,
-      "snowfallCm": 0,
-      "windKph": 20.2,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 3820,
-      "gustKph": 104.4,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-02T17:00:00.000Z",
-      "temperatureC": 5,
-      "snowfallCm": 0,
-      "windKph": 23.3,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 3910,
-      "gustKph": 114.5,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-02T18:00:00.000Z",
-      "temperatureC": 5.8,
-      "snowfallCm": 0,
-      "windKph": 25.3,
-      "windDirectionDeg": 322,
-      "freezingLevelM": 3990,
+      "windKph": 26.6,
+      "windDirectionDeg": 331,
+      "freezingLevelM": 3860,
       "gustKph": 122,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 100
     },
     {
-      "time": "2026-12-02T19:00:00.000Z",
-      "temperatureC": 6.7,
+      "time": "2026-12-02T14:00:00.000Z",
+      "temperatureC": 5.3,
       "snowfallCm": 0,
-      "windKph": 25.1,
+      "windKph": 24.2,
+      "windDirectionDeg": 320,
+      "freezingLevelM": 3950,
+      "gustKph": 122.4,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 100
+    },
+    {
+      "time": "2026-12-02T15:00:00.000Z",
+      "temperatureC": 5.8,
+      "snowfallCm": 0,
+      "windKph": 23.1,
       "windDirectionDeg": 319,
-      "freezingLevelM": 3980,
-      "gustKph": 127.1,
+      "freezingLevelM": 4040,
+      "gustKph": 115.6,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 90
+      "cloudPct": 91
+    },
+    {
+      "time": "2026-12-02T16:00:00.000Z",
+      "temperatureC": 5.9,
+      "snowfallCm": 0,
+      "windKph": 23.1,
+      "windDirectionDeg": 317,
+      "freezingLevelM": 4050,
+      "gustKph": 115.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 91
+    },
+    {
+      "time": "2026-12-02T17:00:00.000Z",
+      "temperatureC": 6.2,
+      "snowfallCm": 0,
+      "windKph": 27.4,
+      "windDirectionDeg": 319,
+      "freezingLevelM": 4070,
+      "gustKph": 127.8,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 94
+    },
+    {
+      "time": "2026-12-02T18:00:00.000Z",
+      "temperatureC": 6.7,
+      "snowfallCm": 0,
+      "windKph": 27.1,
+      "windDirectionDeg": 321,
+      "freezingLevelM": 4080,
+      "gustKph": 128.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 94
+    },
+    {
+      "time": "2026-12-02T19:00:00.000Z",
+      "temperatureC": 7.4,
+      "snowfallCm": 0,
+      "windKph": 23.6,
+      "windDirectionDeg": 320,
+      "freezingLevelM": 4070,
+      "gustKph": 129.6,
+      "rainMm": 0.5,
+      "precipitationMm": 0.5,
+      "cloudPct": 96
     },
     {
       "time": "2026-12-02T20:00:00.000Z",
-      "temperatureC": 7.8,
+      "temperatureC": 8.2,
       "snowfallCm": 0,
-      "windKph": 24.1,
-      "windDirectionDeg": 315,
-      "freezingLevelM": 3960,
-      "gustKph": 130,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 76
+      "windKph": 18.4,
+      "windDirectionDeg": 319,
+      "freezingLevelM": 4070,
+      "gustKph": 129.6,
+      "rainMm": 0.5,
+      "precipitationMm": 0.5,
+      "cloudPct": 99
     },
     {
       "time": "2026-12-02T21:00:00.000Z",
-      "temperatureC": 8.8,
+      "temperatureC": 9,
       "snowfallCm": 0,
-      "windKph": 22.9,
-      "windDirectionDeg": 313,
-      "freezingLevelM": 3950,
-      "gustKph": 129.6,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 69
+      "windKph": 14.8,
+      "windDirectionDeg": 318,
+      "freezingLevelM": 4060,
+      "gustKph": 126,
+      "rainMm": 0.5,
+      "precipitationMm": 0.5,
+      "cloudPct": 98
     },
     {
       "time": "2026-12-02T22:00:00.000Z",
-      "temperatureC": 9.7,
-      "snowfallCm": 0,
-      "windKph": 22,
-      "windDirectionDeg": 315,
-      "freezingLevelM": 3940,
-      "gustKph": 124.9,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 76
-    },
-    {
-      "time": "2026-12-02T23:00:00.000Z",
-      "temperatureC": 10.6,
-      "snowfallCm": 0,
-      "windKph": 20.8,
-      "windDirectionDeg": 320,
-      "freezingLevelM": 3930,
-      "gustKph": 117,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 89
-    },
-    {
-      "time": "2026-12-03T00:00:00.000Z",
-      "temperatureC": 11.1,
-      "snowfallCm": 0,
-      "windKph": 20,
-      "windDirectionDeg": 325,
-      "freezingLevelM": 3920,
-      "gustKph": 109.8,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 99
-    },
-    {
-      "time": "2026-12-03T01:00:00.000Z",
-      "temperatureC": 11,
-      "snowfallCm": 0,
-      "windKph": 19.2,
-      "windDirectionDeg": 328,
-      "freezingLevelM": 3550,
-      "gustKph": 104,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-03T02:00:00.000Z",
-      "temperatureC": 10.6,
-      "snowfallCm": 0,
-      "windKph": 18.6,
-      "windDirectionDeg": 330,
-      "freezingLevelM": 3170,
-      "gustKph": 99,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 99
-    },
-    {
-      "time": "2026-12-03T03:00:00.000Z",
-      "temperatureC": 10.1,
-      "snowfallCm": 0,
-      "windKph": 17.5,
-      "windDirectionDeg": 331,
-      "freezingLevelM": 2800,
-      "gustKph": 95.8,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 97
-    },
-    {
-      "time": "2026-12-03T04:00:00.000Z",
-      "temperatureC": 9.7,
-      "snowfallCm": 0,
-      "windKph": 16.2,
-      "windDirectionDeg": 331,
-      "freezingLevelM": 2880,
-      "gustKph": 96.1,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 98
-    },
-    {
-      "time": "2026-12-03T05:00:00.000Z",
-      "temperatureC": 9.2,
+      "temperatureC": 9.9,
       "snowfallCm": 0,
       "windKph": 14.8,
-      "windDirectionDeg": 331,
-      "freezingLevelM": 2970,
-      "gustKph": 98.6,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 99
-    },
-    {
-      "time": "2026-12-03T06:00:00.000Z",
-      "temperatureC": 8.7,
-      "snowfallCm": 0,
-      "windKph": 13.2,
-      "windDirectionDeg": 330,
-      "freezingLevelM": 3050,
-      "gustKph": 98.6,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 98
-    },
-    {
-      "time": "2026-12-03T07:00:00.000Z",
-      "temperatureC": 8.2,
-      "snowfallCm": 0,
-      "windKph": 11.3,
-      "windDirectionDeg": 326,
-      "freezingLevelM": 3270,
-      "gustKph": 94,
-      "rainMm": 0.3,
-      "precipitationMm": 0.3,
-      "cloudPct": 90
-    },
-    {
-      "time": "2026-12-03T08:00:00.000Z",
-      "temperatureC": 7.6,
-      "snowfallCm": 0,
-      "windKph": 9.5,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 3480,
-      "gustKph": 87.5,
-      "rainMm": 0.3,
-      "precipitationMm": 0.3,
-      "cloudPct": 79
-    },
-    {
-      "time": "2026-12-03T09:00:00.000Z",
-      "temperatureC": 7.2,
-      "snowfallCm": 0,
-      "windKph": 8,
-      "windDirectionDeg": 316,
-      "freezingLevelM": 3700,
-      "gustKph": 80.6,
-      "rainMm": 0.3,
-      "precipitationMm": 0.3,
-      "cloudPct": 73
-    },
-    {
-      "time": "2026-12-03T10:00:00.000Z",
-      "temperatureC": 6.9,
-      "snowfallCm": 0,
-      "windKph": 7.3,
-      "windDirectionDeg": 314,
-      "freezingLevelM": 3550,
-      "gustKph": 74.5,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 77
-    },
-    {
-      "time": "2026-12-03T11:00:00.000Z",
-      "temperatureC": 6.8,
-      "snowfallCm": 0,
-      "windKph": 7.1,
-      "windDirectionDeg": 315,
-      "freezingLevelM": 3400,
-      "gustKph": 68.8,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 86
-    },
-    {
-      "time": "2026-12-03T12:00:00.000Z",
-      "temperatureC": 6.7,
-      "snowfallCm": 0,
-      "windKph": 6.9,
-      "windDirectionDeg": 315,
-      "freezingLevelM": 3250,
-      "gustKph": 64.1,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 91
-    },
-    {
-      "time": "2026-12-03T13:00:00.000Z",
-      "temperatureC": 6.7,
-      "snowfallCm": 0,
-      "windKph": 6.5,
-      "windDirectionDeg": 314,
-      "freezingLevelM": 3290,
-      "gustKph": 60.8,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 85
-    },
-    {
-      "time": "2026-12-03T14:00:00.000Z",
-      "temperatureC": 6.7,
-      "snowfallCm": 0,
-      "windKph": 6.2,
-      "windDirectionDeg": 311,
-      "freezingLevelM": 3340,
-      "gustKph": 58.7,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 74
-    },
-    {
-      "time": "2026-12-03T15:00:00.000Z",
-      "temperatureC": 6.7,
-      "snowfallCm": 0,
-      "windKph": 6.4,
-      "windDirectionDeg": 313,
-      "freezingLevelM": 3380,
-      "gustKph": 57.6,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 69
-    },
-    {
-      "time": "2026-12-03T16:00:00.000Z",
-      "temperatureC": 6.8,
-      "snowfallCm": 0,
-      "windKph": 7,
-      "windDirectionDeg": 316,
-      "freezingLevelM": 3480,
-      "gustKph": 58,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 76
-    },
-    {
-      "time": "2026-12-03T17:00:00.000Z",
-      "temperatureC": 7,
-      "snowfallCm": 0,
-      "windKph": 8.2,
-      "windDirectionDeg": 319,
-      "freezingLevelM": 3580,
-      "gustKph": 59.8,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 89
-    },
-    {
-      "time": "2026-12-03T18:00:00.000Z",
-      "temperatureC": 7.5,
-      "snowfallCm": 0,
-      "windKph": 9.6,
-      "windDirectionDeg": 322,
-      "freezingLevelM": 3680,
-      "gustKph": 63,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 98
-    },
-    {
-      "time": "2026-12-03T19:00:00.000Z",
-      "temperatureC": 8.6,
-      "snowfallCm": 0,
-      "windKph": 11.6,
-      "windDirectionDeg": 324,
-      "freezingLevelM": 3850,
-      "gustKph": 68.8,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-03T20:00:00.000Z",
-      "temperatureC": 10.2,
-      "snowfallCm": 0,
-      "windKph": 13.7,
-      "windDirectionDeg": 326,
-      "freezingLevelM": 4010,
-      "gustKph": 76.3,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-03T21:00:00.000Z",
-      "temperatureC": 11.4,
-      "snowfallCm": 0,
-      "windKph": 15.5,
-      "windDirectionDeg": 325,
-      "freezingLevelM": 4180,
-      "gustKph": 82.4,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 99
-    },
-    {
-      "time": "2026-12-03T22:00:00.000Z",
-      "temperatureC": 12.2,
-      "snowfallCm": 0,
-      "windKph": 16.3,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 4230,
-      "gustKph": 86.4,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 99
-    },
-    {
-      "time": "2026-12-03T23:00:00.000Z",
-      "temperatureC": 12.8,
-      "snowfallCm": 0,
-      "windKph": 16.6,
-      "windDirectionDeg": 319,
-      "freezingLevelM": 4290,
-      "gustKph": 89.6,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 99
-    },
-    {
-      "time": "2026-12-04T00:00:00.000Z",
-      "temperatureC": 13.1,
-      "snowfallCm": 0,
-      "windKph": 16.9,
-      "windDirectionDeg": 317,
-      "freezingLevelM": 4340,
-      "gustKph": 91.4,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 99
-    },
-    {
-      "time": "2026-12-04T01:00:00.000Z",
-      "temperatureC": 13.4,
-      "snowfallCm": 0,
-      "windKph": 17.3,
-      "windDirectionDeg": 318,
-      "freezingLevelM": 4410,
-      "gustKph": 91.8,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 98
-    },
-    {
-      "time": "2026-12-04T02:00:00.000Z",
-      "temperatureC": 13.4,
-      "snowfallCm": 0,
-      "windKph": 17.9,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 4470,
-      "gustKph": 91.1,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 97
-    },
-    {
-      "time": "2026-12-04T03:00:00.000Z",
-      "temperatureC": 13.2,
-      "snowfallCm": 0,
-      "windKph": 18.4,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 4540,
-      "gustKph": 91.8,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 95
-    },
-    {
-      "time": "2026-12-04T04:00:00.000Z",
-      "temperatureC": 12.5,
-      "snowfallCm": 0,
-      "windKph": 18.7,
-      "windDirectionDeg": 326,
-      "freezingLevelM": 4580,
-      "gustKph": 95,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 92
-    },
-    {
-      "time": "2026-12-04T05:00:00.000Z",
-      "temperatureC": 11.6,
-      "snowfallCm": 0,
-      "windKph": 18.9,
-      "windDirectionDeg": 329,
-      "freezingLevelM": 4610,
-      "gustKph": 99.7,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 89
-    },
-    {
-      "time": "2026-12-04T06:00:00.000Z",
-      "temperatureC": 10.8,
-      "snowfallCm": 0,
-      "windKph": 19.8,
-      "windDirectionDeg": 331,
-      "freezingLevelM": 4650,
-      "gustKph": 104.4,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 88
-    },
-    {
-      "time": "2026-12-04T07:00:00.000Z",
-      "temperatureC": 10.3,
-      "snowfallCm": 0,
-      "windKph": 21.9,
-      "windDirectionDeg": 330,
-      "freezingLevelM": 4500,
-      "gustKph": 109.8,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 91
-    },
-    {
-      "time": "2026-12-04T08:00:00.000Z",
-      "temperatureC": 9.9,
-      "snowfallCm": 0,
-      "windKph": 24.2,
-      "windDirectionDeg": 329,
-      "freezingLevelM": 4360,
-      "gustKph": 115.6,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 96
-    },
-    {
-      "time": "2026-12-04T09:00:00.000Z",
-      "temperatureC": 9.5,
-      "snowfallCm": 0,
-      "windKph": 26,
-      "windDirectionDeg": 328,
-      "freezingLevelM": 4210,
-      "gustKph": 119.5,
-      "rainMm": 0.2,
-      "precipitationMm": 0.2,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-04T10:00:00.000Z",
-      "temperatureC": 9.2,
-      "snowfallCm": 0,
-      "windKph": 24,
-      "windDirectionDeg": 330,
-      "freezingLevelM": 4160,
-      "gustKph": 115.9,
-      "rainMm": 0.4,
-      "precipitationMm": 0.4,
-      "cloudPct": 96
-    },
-    {
-      "time": "2026-12-04T11:00:00.000Z",
-      "temperatureC": 8.9,
-      "snowfallCm": 0,
-      "windKph": 24.6,
-      "windDirectionDeg": 330,
-      "freezingLevelM": 4100,
-      "gustKph": 118.1,
-      "rainMm": 0.4,
-      "precipitationMm": 0.4,
-      "cloudPct": 99
-    },
-    {
-      "time": "2026-12-04T12:00:00.000Z",
-      "temperatureC": 8.7,
-      "snowfallCm": 0,
-      "windKph": 24.5,
-      "windDirectionDeg": 329,
-      "freezingLevelM": 4050,
-      "gustKph": 119.9,
-      "rainMm": 0.4,
-      "precipitationMm": 0.4,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-04T13:00:00.000Z",
-      "temperatureC": 8.6,
-      "snowfallCm": 0,
-      "windKph": 23.7,
-      "windDirectionDeg": 328,
-      "freezingLevelM": 4110,
-      "gustKph": 120.6,
-      "rainMm": 0.7,
-      "precipitationMm": 0.7,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-04T14:00:00.000Z",
-      "temperatureC": 8.6,
-      "snowfallCm": 0,
-      "windKph": 22.1,
-      "windDirectionDeg": 327,
-      "freezingLevelM": 4160,
-      "gustKph": 121,
-      "rainMm": 0.7,
-      "precipitationMm": 0.7,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-04T15:00:00.000Z",
-      "temperatureC": 8.6,
-      "snowfallCm": 0,
-      "windKph": 20,
-      "windDirectionDeg": 325,
-      "freezingLevelM": 4220,
-      "gustKph": 121,
-      "rainMm": 0.7,
-      "precipitationMm": 0.7,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-04T16:00:00.000Z",
-      "temperatureC": 8.7,
-      "snowfallCm": 0,
-      "windKph": 18.1,
-      "windDirectionDeg": 323,
-      "freezingLevelM": 3990,
-      "gustKph": 120.2,
-      "rainMm": 0.7,
-      "precipitationMm": 0.7,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-04T17:00:00.000Z",
-      "temperatureC": 8.9,
-      "snowfallCm": 0,
-      "windKph": 16.2,
       "windDirectionDeg": 320,
-      "freezingLevelM": 3750,
-      "gustKph": 119.5,
-      "rainMm": 0.7,
-      "precipitationMm": 0.7,
-      "cloudPct": 100
-    },
-    {
-      "time": "2026-12-04T18:00:00.000Z",
-      "temperatureC": 9.3,
-      "snowfallCm": 0,
-      "windKph": 14.9,
-      "windDirectionDeg": 318,
-      "freezingLevelM": 3520,
-      "gustKph": 118.4,
-      "rainMm": 0.7,
-      "precipitationMm": 0.7,
-      "cloudPct": 96
-    },
-    {
-      "time": "2026-12-04T19:00:00.000Z",
-      "temperatureC": 9.9,
-      "snowfallCm": 0,
-      "windKph": 14.1,
-      "windDirectionDeg": 318,
-      "freezingLevelM": 3420,
-      "gustKph": 117.4,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 89
-    },
-    {
-      "time": "2026-12-04T20:00:00.000Z",
-      "temperatureC": 10.8,
-      "snowfallCm": 0,
-      "windKph": 13.5,
-      "windDirectionDeg": 317,
-      "freezingLevelM": 3330,
+      "freezingLevelM": 3980,
       "gustKph": 116.3,
       "rainMm": 0.1,
       "precipitationMm": 0.1,
-      "cloudPct": 80
+      "cloudPct": 90
     },
     {
-      "time": "2026-12-04T21:00:00.000Z",
-      "temperatureC": 11.8,
+      "time": "2026-12-02T23:00:00.000Z",
+      "temperatureC": 10.8,
       "snowfallCm": 0,
-      "windKph": 13.1,
-      "windDirectionDeg": 318,
-      "freezingLevelM": 3230,
-      "gustKph": 114.8,
+      "windKph": 16.3,
+      "windDirectionDeg": 323,
+      "freezingLevelM": 3900,
+      "gustKph": 103,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 78
+    },
+    {
+      "time": "2026-12-03T00:00:00.000Z",
+      "temperatureC": 11.5,
+      "snowfallCm": 0,
+      "windKph": 17.4,
+      "windDirectionDeg": 323,
+      "freezingLevelM": 3820,
+      "gustKph": 92.9,
       "rainMm": 0.1,
       "precipitationMm": 0.1,
       "cloudPct": 70
     },
     {
-      "time": "2026-12-04T22:00:00.000Z",
-      "temperatureC": 12.8,
+      "time": "2026-12-03T01:00:00.000Z",
+      "temperatureC": 12,
+      "snowfallCm": 0,
+      "windKph": 17.1,
+      "windDirectionDeg": 318,
+      "freezingLevelM": 3390,
+      "gustKph": 90,
+      "rainMm": 0.2,
+      "precipitationMm": 0.3,
+      "cloudPct": 70
+    },
+    {
+      "time": "2026-12-03T02:00:00.000Z",
+      "temperatureC": 12.3,
+      "snowfallCm": 0,
+      "windKph": 16.4,
+      "windDirectionDeg": 312,
+      "freezingLevelM": 2960,
+      "gustKph": 90,
+      "rainMm": 0.2,
+      "precipitationMm": 0.3,
+      "cloudPct": 74
+    },
+    {
+      "time": "2026-12-03T03:00:00.000Z",
+      "temperatureC": 12.3,
+      "snowfallCm": 0,
+      "windKph": 15.4,
+      "windDirectionDeg": 307,
+      "freezingLevelM": 2530,
+      "gustKph": 89.6,
+      "rainMm": 0.2,
+      "precipitationMm": 0.3,
+      "cloudPct": 79
+    },
+    {
+      "time": "2026-12-03T04:00:00.000Z",
+      "temperatureC": 12,
       "snowfallCm": 0,
       "windKph": 12.9,
+      "windDirectionDeg": 309,
+      "freezingLevelM": 2930,
+      "gustKph": 87.1,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 83
+    },
+    {
+      "time": "2026-12-03T05:00:00.000Z",
+      "temperatureC": 11.4,
+      "snowfallCm": 0,
+      "windKph": 9.9,
+      "windDirectionDeg": 315,
+      "freezingLevelM": 3330,
+      "gustKph": 83.5,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 88
+    },
+    {
+      "time": "2026-12-03T06:00:00.000Z",
+      "temperatureC": 10.7,
+      "snowfallCm": 0,
+      "windKph": 7.6,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 3730,
+      "gustKph": 78.8,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 91
+    },
+    {
+      "time": "2026-12-03T07:00:00.000Z",
+      "temperatureC": 9.8,
+      "snowfallCm": 0,
+      "windKph": 6.5,
+      "windDirectionDeg": 326,
+      "freezingLevelM": 3700,
+      "gustKph": 71.6,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 91
+    },
+    {
+      "time": "2026-12-03T08:00:00.000Z",
+      "temperatureC": 8.9,
+      "snowfallCm": 0,
+      "windKph": 5.8,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 3670,
+      "gustKph": 63.7,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 89
+    },
+    {
+      "time": "2026-12-03T09:00:00.000Z",
+      "temperatureC": 8.2,
+      "snowfallCm": 0,
+      "windKph": 5.5,
+      "windDirectionDeg": 322,
+      "freezingLevelM": 3640,
+      "gustKph": 58.3,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 89
+    },
+    {
+      "time": "2026-12-03T10:00:00.000Z",
+      "temperatureC": 7.8,
+      "snowfallCm": 0,
+      "windKph": 5.6,
+      "windDirectionDeg": 320,
+      "freezingLevelM": 3460,
+      "gustKph": 58.3,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
+      "cloudPct": 92
+    },
+    {
+      "time": "2026-12-03T11:00:00.000Z",
+      "temperatureC": 7.6,
+      "snowfallCm": 0,
+      "windKph": 6.1,
+      "windDirectionDeg": 320,
+      "freezingLevelM": 3290,
+      "gustKph": 60.8,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
+      "cloudPct": 95
+    },
+    {
+      "time": "2026-12-03T12:00:00.000Z",
+      "temperatureC": 7.4,
+      "snowfallCm": 0,
+      "windKph": 6.6,
       "windDirectionDeg": 319,
-      "freezingLevelM": 3000,
-      "gustKph": 112.7,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 59
+      "freezingLevelM": 3110,
+      "gustKph": 63.7,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
+      "cloudPct": 97
     },
     {
-      "time": "2026-12-04T23:00:00.000Z",
-      "temperatureC": 13.5,
+      "time": "2026-12-03T13:00:00.000Z",
+      "temperatureC": 7.3,
       "snowfallCm": 0,
-      "windKph": 12.5,
+      "windKph": 6.9,
+      "windDirectionDeg": 317,
+      "freezingLevelM": 3140,
+      "gustKph": 65.9,
+      "rainMm": 1.7,
+      "precipitationMm": 1.7,
+      "cloudPct": 95
+    },
+    {
+      "time": "2026-12-03T14:00:00.000Z",
+      "temperatureC": 7.1,
+      "snowfallCm": 0,
+      "windKph": 7,
+      "windDirectionDeg": 316,
+      "freezingLevelM": 3160,
+      "gustKph": 68,
+      "rainMm": 1.7,
+      "precipitationMm": 1.7,
+      "cloudPct": 91
+    },
+    {
+      "time": "2026-12-03T15:00:00.000Z",
+      "temperatureC": 7.1,
+      "snowfallCm": 0,
+      "windKph": 7.8,
+      "windDirectionDeg": 316,
+      "freezingLevelM": 3190,
+      "gustKph": 70.6,
+      "rainMm": 1.7,
+      "precipitationMm": 1.7,
+      "cloudPct": 88
+    },
+    {
+      "time": "2026-12-03T16:00:00.000Z",
+      "temperatureC": 7.2,
+      "snowfallCm": 0,
+      "windKph": 9.1,
+      "windDirectionDeg": 319,
+      "freezingLevelM": 3150,
+      "gustKph": 72,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 89
+    },
+    {
+      "time": "2026-12-03T17:00:00.000Z",
+      "temperatureC": 7.3,
+      "snowfallCm": 0,
+      "windKph": 10.8,
+      "windDirectionDeg": 323,
+      "freezingLevelM": 3110,
+      "gustKph": 73.8,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 91
+    },
+    {
+      "time": "2026-12-03T18:00:00.000Z",
+      "temperatureC": 7.8,
+      "snowfallCm": 0,
+      "windKph": 13,
+      "windDirectionDeg": 323,
+      "freezingLevelM": 3070,
+      "gustKph": 78.1,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 92
+    },
+    {
+      "time": "2026-12-03T19:00:00.000Z",
+      "temperatureC": 9,
+      "snowfallCm": 0,
+      "windKph": 16,
+      "windDirectionDeg": 321,
+      "freezingLevelM": 3270,
+      "gustKph": 87.5,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
+      "cloudPct": 92
+    },
+    {
+      "time": "2026-12-03T20:00:00.000Z",
+      "temperatureC": 10.4,
+      "snowfallCm": 0,
+      "windKph": 19.5,
+      "windDirectionDeg": 318,
+      "freezingLevelM": 3470,
+      "gustKph": 99.7,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
+      "cloudPct": 91
+    },
+    {
+      "time": "2026-12-03T21:00:00.000Z",
+      "temperatureC": 11.5,
+      "snowfallCm": 0,
+      "windKph": 22.2,
+      "windDirectionDeg": 318,
+      "freezingLevelM": 3670,
+      "gustKph": 109.1,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
+      "cloudPct": 91
+    },
+    {
+      "time": "2026-12-03T22:00:00.000Z",
+      "temperatureC": 12,
+      "snowfallCm": 0,
+      "windKph": 23.5,
+      "windDirectionDeg": 318,
+      "freezingLevelM": 3730,
+      "gustKph": 113.8,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
+      "cloudPct": 93
+    },
+    {
+      "time": "2026-12-03T23:00:00.000Z",
+      "temperatureC": 12.1,
+      "snowfallCm": 0,
+      "windKph": 23.9,
       "windDirectionDeg": 320,
-      "freezingLevelM": 2760,
-      "gustKph": 109.8,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 49
+      "freezingLevelM": 3780,
+      "gustKph": 116.3,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
+      "cloudPct": 96
     },
     {
-      "time": "2026-12-05T00:00:00.000Z",
-      "temperatureC": 13.9,
+      "time": "2026-12-04T00:00:00.000Z",
+      "temperatureC": 12.1,
       "snowfallCm": 0,
-      "windKph": 12.1,
+      "windKph": 23.7,
+      "windDirectionDeg": 321,
+      "freezingLevelM": 3840,
+      "gustKph": 117.4,
+      "rainMm": 0.2,
+      "precipitationMm": 0.2,
+      "cloudPct": 98
+    },
+    {
+      "time": "2026-12-04T01:00:00.000Z",
+      "temperatureC": 12,
+      "snowfallCm": 0,
+      "windKph": 22.9,
+      "windDirectionDeg": 325,
+      "freezingLevelM": 3940,
+      "gustKph": 117.4,
+      "rainMm": 0.3,
+      "precipitationMm": 0.3,
+      "cloudPct": 99
+    },
+    {
+      "time": "2026-12-04T02:00:00.000Z",
+      "temperatureC": 11.6,
+      "snowfallCm": 0,
+      "windKph": 21.8,
+      "windDirectionDeg": 330,
+      "freezingLevelM": 4050,
+      "gustKph": 116.6,
+      "rainMm": 0.3,
+      "precipitationMm": 0.3,
+      "cloudPct": 99
+    },
+    {
+      "time": "2026-12-04T03:00:00.000Z",
+      "temperatureC": 11.3,
+      "snowfallCm": 0,
+      "windKph": 21,
+      "windDirectionDeg": 334,
+      "freezingLevelM": 4150,
+      "gustKph": 114.8,
+      "rainMm": 0.3,
+      "precipitationMm": 0.3,
+      "cloudPct": 99
+    },
+    {
+      "time": "2026-12-04T04:00:00.000Z",
+      "temperatureC": 10.9,
+      "snowfallCm": 0,
+      "windKph": 20.8,
+      "windDirectionDeg": 335,
+      "freezingLevelM": 4090,
+      "gustKph": 112,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 99
+    },
+    {
+      "time": "2026-12-04T05:00:00.000Z",
+      "temperatureC": 10.4,
+      "snowfallCm": 0,
+      "windKph": 20.7,
+      "windDirectionDeg": 335,
+      "freezingLevelM": 4030,
+      "gustKph": 108.4,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 100
+    },
+    {
+      "time": "2026-12-04T06:00:00.000Z",
+      "temperatureC": 9.9,
+      "snowfallCm": 0,
+      "windKph": 21.1,
+      "windDirectionDeg": 334,
+      "freezingLevelM": 3970,
+      "gustKph": 106.6,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 100
+    },
+    {
+      "time": "2026-12-04T07:00:00.000Z",
+      "temperatureC": 9.4,
+      "snowfallCm": 0,
+      "windKph": 22.1,
+      "windDirectionDeg": 332,
+      "freezingLevelM": 3950,
+      "gustKph": 108.4,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 100
+    },
+    {
+      "time": "2026-12-04T08:00:00.000Z",
+      "temperatureC": 8.8,
+      "snowfallCm": 0,
+      "windKph": 23.6,
+      "windDirectionDeg": 330,
+      "freezingLevelM": 3930,
+      "gustKph": 112,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 100
+    },
+    {
+      "time": "2026-12-04T09:00:00.000Z",
+      "temperatureC": 8.4,
+      "snowfallCm": 0,
+      "windKph": 24.7,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 3910,
+      "gustKph": 115.9,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 100
+    },
+    {
+      "time": "2026-12-04T10:00:00.000Z",
+      "temperatureC": 8.2,
+      "snowfallCm": 0,
+      "windKph": 25.3,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 4000,
+      "gustKph": 120.2,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 100
+    },
+    {
+      "time": "2026-12-04T11:00:00.000Z",
+      "temperatureC": 8.1,
+      "snowfallCm": 0,
+      "windKph": 25.6,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 4080,
+      "gustKph": 124.9,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 99
+    },
+    {
+      "time": "2026-12-04T12:00:00.000Z",
+      "temperatureC": 8,
+      "snowfallCm": 0,
+      "windKph": 24.4,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 4170,
+      "gustKph": 128.2,
+      "rainMm": 0.6,
+      "precipitationMm": 0.6,
+      "cloudPct": 99
+    },
+    {
+      "time": "2026-12-04T13:00:00.000Z",
+      "temperatureC": 8,
+      "snowfallCm": 0,
+      "windKph": 20.7,
+      "windDirectionDeg": 327,
+      "freezingLevelM": 4080,
+      "gustKph": 129.6,
+      "rainMm": 1.1,
+      "precipitationMm": 1.1,
+      "cloudPct": 99
+    },
+    {
+      "time": "2026-12-04T14:00:00.000Z",
+      "temperatureC": 7.9,
+      "snowfallCm": 0,
+      "windKph": 15.7,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 4000,
+      "gustKph": 129.6,
+      "rainMm": 1.1,
+      "precipitationMm": 1.1,
+      "cloudPct": 98
+    },
+    {
+      "time": "2026-12-04T15:00:00.000Z",
+      "temperatureC": 8.1,
+      "snowfallCm": 0,
+      "windKph": 11.9,
+      "windDirectionDeg": 321,
+      "freezingLevelM": 3910,
+      "gustKph": 126.7,
+      "rainMm": 1.1,
+      "precipitationMm": 1.1,
+      "cloudPct": 98
+    },
+    {
+      "time": "2026-12-04T16:00:00.000Z",
+      "temperatureC": 8.4,
+      "snowfallCm": 0,
+      "windKph": 10.3,
       "windDirectionDeg": 320,
-      "freezingLevelM": 2530,
-      "gustKph": 105.8,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 41
+      "freezingLevelM": 3800,
+      "gustKph": 119.9,
+      "rainMm": 0.3,
+      "precipitationMm": 0.3,
+      "cloudPct": 99
     },
     {
-      "time": "2026-12-05T01:00:00.000Z",
-      "temperatureC": 14,
-      "snowfallCm": 0,
-      "windKph": 11.6,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 2590,
-      "gustKph": 100.1,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 36
-    },
-    {
-      "time": "2026-12-05T02:00:00.000Z",
-      "temperatureC": 13.7,
-      "snowfallCm": 0,
-      "windKph": 11.1,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 2660,
-      "gustKph": 92.9,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 31
-    },
-    {
-      "time": "2026-12-05T03:00:00.000Z",
-      "temperatureC": 13.3,
-      "snowfallCm": 0,
-      "windKph": 10.6,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 2720,
-      "gustKph": 84.6,
-      "rainMm": 0,
-      "precipitationMm": 0,
-      "cloudPct": 28
-    },
-    {
-      "time": "2026-12-05T04:00:00.000Z",
-      "temperatureC": 12.7,
+      "time": "2026-12-04T17:00:00.000Z",
+      "temperatureC": 8.8,
       "snowfallCm": 0,
       "windKph": 10,
       "windDirectionDeg": 321,
-      "freezingLevelM": 2750,
-      "gustKph": 76.7,
+      "freezingLevelM": 3690,
+      "gustKph": 110.5,
+      "rainMm": 0.3,
+      "precipitationMm": 0.3,
+      "cloudPct": 99
+    },
+    {
+      "time": "2026-12-04T18:00:00.000Z",
+      "temperatureC": 9.4,
+      "snowfallCm": 0,
+      "windKph": 10.1,
+      "windDirectionDeg": 321,
+      "freezingLevelM": 3580,
+      "gustKph": 101.5,
+      "rainMm": 0.3,
+      "precipitationMm": 0.3,
+      "cloudPct": 99
+    },
+    {
+      "time": "2026-12-04T19:00:00.000Z",
+      "temperatureC": 10.1,
+      "snowfallCm": 0,
+      "windKph": 10.8,
+      "windDirectionDeg": 318,
+      "freezingLevelM": 3500,
+      "gustKph": 93.2,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 97
+    },
+    {
+      "time": "2026-12-04T20:00:00.000Z",
+      "temperatureC": 11,
+      "snowfallCm": 0,
+      "windKph": 12.1,
+      "windDirectionDeg": 316,
+      "freezingLevelM": 3420,
+      "gustKph": 85,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 93
+    },
+    {
+      "time": "2026-12-04T21:00:00.000Z",
+      "temperatureC": 11.7,
+      "snowfallCm": 0,
+      "windKph": 13.1,
+      "windDirectionDeg": 313,
+      "freezingLevelM": 3340,
+      "gustKph": 79.2,
+      "rainMm": 0.1,
+      "precipitationMm": 0.1,
+      "cloudPct": 90
+    },
+    {
+      "time": "2026-12-04T22:00:00.000Z",
+      "temperatureC": 12.4,
+      "snowfallCm": 0,
+      "windKph": 12,
+      "windDirectionDeg": 310,
+      "freezingLevelM": 3410,
+      "gustKph": 85,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 26
+      "cloudPct": 89
+    },
+    {
+      "time": "2026-12-04T23:00:00.000Z",
+      "temperatureC": 13,
+      "snowfallCm": 0,
+      "windKph": 12.9,
+      "windDirectionDeg": 309,
+      "freezingLevelM": 3470,
+      "gustKph": 81.4,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 85
+    },
+    {
+      "time": "2026-12-05T00:00:00.000Z",
+      "temperatureC": 13.3,
+      "snowfallCm": 0,
+      "windKph": 13.4,
+      "windDirectionDeg": 307,
+      "freezingLevelM": 3540,
+      "gustKph": 78.1,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 81
+    },
+    {
+      "time": "2026-12-05T01:00:00.000Z",
+      "temperatureC": 13.3,
+      "snowfallCm": 0,
+      "windKph": 13.1,
+      "windDirectionDeg": 306,
+      "freezingLevelM": 3490,
+      "gustKph": 75.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 75
+    },
+    {
+      "time": "2026-12-05T02:00:00.000Z",
+      "temperatureC": 13.1,
+      "snowfallCm": 0,
+      "windKph": 12.7,
+      "windDirectionDeg": 305,
+      "freezingLevelM": 3440,
+      "gustKph": 72.7,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 67
+    },
+    {
+      "time": "2026-12-05T03:00:00.000Z",
+      "temperatureC": 12.7,
+      "snowfallCm": 0,
+      "windKph": 12.1,
+      "windDirectionDeg": 303,
+      "freezingLevelM": 3390,
+      "gustKph": 70.6,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 59
+    },
+    {
+      "time": "2026-12-05T04:00:00.000Z",
+      "temperatureC": 12.1,
+      "snowfallCm": 0,
+      "windKph": 11.3,
+      "windDirectionDeg": 303,
+      "freezingLevelM": 3260,
+      "gustKph": 68.8,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 51
     },
     {
       "time": "2026-12-05T05:00:00.000Z",
-      "temperatureC": 12,
+      "temperatureC": 11.4,
       "snowfallCm": 0,
-      "windKph": 9.5,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 2780,
-      "gustKph": 69.5,
+      "windKph": 10.7,
+      "windDirectionDeg": 303,
+      "freezingLevelM": 3120,
+      "gustKph": 66.6,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 23
+      "cloudPct": 45
     },
     {
       "time": "2026-12-05T06:00:00.000Z",
-      "temperatureC": 11.2,
+      "temperatureC": 10.5,
       "snowfallCm": 0,
-      "windKph": 9,
-      "windDirectionDeg": 322,
-      "freezingLevelM": 2810,
-      "gustKph": 64.1,
+      "windKph": 10,
+      "windDirectionDeg": 303,
+      "freezingLevelM": 2990,
+      "gustKph": 64.4,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 21
+      "cloudPct": 41
     },
     {
       "time": "2026-12-05T07:00:00.000Z",
-      "temperatureC": 10.2,
+      "temperatureC": 9.4,
       "snowfallCm": 0,
-      "windKph": 8.3,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 2920,
-      "gustKph": 60.1,
+      "windKph": 9.4,
+      "windDirectionDeg": 305,
+      "freezingLevelM": 3230,
+      "gustKph": 61.9,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 18
+      "cloudPct": 40
     },
     {
       "time": "2026-12-05T08:00:00.000Z",
-      "temperatureC": 8.8,
+      "temperatureC": 7.9,
       "snowfallCm": 0,
-      "windKph": 7.6,
-      "windDirectionDeg": 322,
-      "freezingLevelM": 3040,
-      "gustKph": 56.9,
+      "windKph": 8.7,
+      "windDirectionDeg": 308,
+      "freezingLevelM": 3470,
+      "gustKph": 58.7,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 14
+      "cloudPct": 42
     },
     {
       "time": "2026-12-05T09:00:00.000Z",
-      "temperatureC": 7.3,
+      "temperatureC": 6.3,
       "snowfallCm": 0,
-      "windKph": 6.8,
-      "windDirectionDeg": 320,
-      "freezingLevelM": 3150,
-      "gustKph": 54.7,
+      "windKph": 7.9,
+      "windDirectionDeg": 313,
+      "freezingLevelM": 3710,
+      "gustKph": 55.8,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 10
+      "cloudPct": 45
     },
     {
       "time": "2026-12-05T10:00:00.000Z",
-      "temperatureC": 5.9,
+      "temperatureC": 4.7,
       "snowfallCm": 0,
-      "windKph": 6.1,
+      "windKph": 7.5,
       "windDirectionDeg": 320,
-      "freezingLevelM": 3270,
-      "gustKph": 53.6,
+      "freezingLevelM": 3780,
+      "gustKph": 53.3,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 8
+      "cloudPct": 50
     },
     {
       "time": "2026-12-05T11:00:00.000Z",
-      "temperatureC": 4.7,
+      "temperatureC": 3.3,
       "snowfallCm": 0,
-      "windKph": 5.9,
-      "windDirectionDeg": 320,
-      "freezingLevelM": 3400,
-      "gustKph": 53.6,
+      "windKph": 7.2,
+      "windDirectionDeg": 325,
+      "freezingLevelM": 3850,
+      "gustKph": 51.8,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 8
+      "cloudPct": 54
     },
     {
       "time": "2026-12-05T12:00:00.000Z",
-      "temperatureC": 4,
+      "temperatureC": 2.4,
       "snowfallCm": 0,
-      "windKph": 6.1,
-      "windDirectionDeg": 320,
-      "freezingLevelM": 3520,
-      "gustKph": 54.7,
+      "windKph": 7.4,
+      "windDirectionDeg": 328,
+      "freezingLevelM": 3920,
+      "gustKph": 51.5,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 12
+      "cloudPct": 58
     },
     {
       "time": "2026-12-05T13:00:00.000Z",
-      "temperatureC": 3.7,
+      "temperatureC": 1.8,
       "snowfallCm": 0,
-      "windKph": 7,
-      "windDirectionDeg": 320,
-      "freezingLevelM": 3650,
-      "gustKph": 57.6,
+      "windKph": 7.8,
+      "windDirectionDeg": 328,
+      "freezingLevelM": 4110,
+      "gustKph": 52.9,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 22
+      "cloudPct": 62
     },
     {
       "time": "2026-12-05T14:00:00.000Z",
-      "temperatureC": 3.7,
+      "temperatureC": 1.6,
       "snowfallCm": 0,
-      "windKph": 8.2,
-      "windDirectionDeg": 320,
-      "freezingLevelM": 3770,
-      "gustKph": 62.3,
+      "windKph": 8.4,
+      "windDirectionDeg": 326,
+      "freezingLevelM": 4290,
+      "gustKph": 55.1,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 37
+      "cloudPct": 67
     },
     {
       "time": "2026-12-05T15:00:00.000Z",
-      "temperatureC": 4,
+      "temperatureC": 1.5,
       "snowfallCm": 0,
-      "windKph": 9.8,
-      "windDirectionDeg": 320,
-      "freezingLevelM": 3900,
-      "gustKph": 68,
+      "windKph": 9.3,
+      "windDirectionDeg": 323,
+      "freezingLevelM": 4480,
+      "gustKph": 58.7,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 55
+      "cloudPct": 71
     },
     {
       "time": "2026-12-05T16:00:00.000Z",
-      "temperatureC": 4.4,
+      "temperatureC": 1.7,
       "snowfallCm": 0,
-      "windKph": 11.6,
+      "windKph": 10.2,
       "windDirectionDeg": 321,
-      "freezingLevelM": 4060,
-      "gustKph": 74.5,
+      "freezingLevelM": 4450,
+      "gustKph": 62.6,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 73
+      "cloudPct": 76
     },
     {
       "time": "2026-12-05T17:00:00.000Z",
-      "temperatureC": 5,
+      "temperatureC": 2,
       "snowfallCm": 0,
-      "windKph": 13.6,
+      "windKph": 11.4,
+      "windDirectionDeg": 319,
+      "freezingLevelM": 4410,
+      "gustKph": 67.3,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 80
+    },
+    {
+      "time": "2026-12-05T18:00:00.000Z",
+      "temperatureC": 2.4,
+      "snowfallCm": 0,
+      "windKph": 12.6,
+      "windDirectionDeg": 319,
+      "freezingLevelM": 4380,
+      "gustKph": 72,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 83
+    },
+    {
+      "time": "2026-12-05T19:00:00.000Z",
+      "temperatureC": 3.1,
+      "snowfallCm": 0,
+      "windKph": 14.3,
+      "windDirectionDeg": 320,
+      "freezingLevelM": 4460,
+      "gustKph": 77.4,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 85
+    },
+    {
+      "time": "2026-12-05T20:00:00.000Z",
+      "temperatureC": 4.1,
+      "snowfallCm": 0,
+      "windKph": 16.4,
       "windDirectionDeg": 321,
-      "freezingLevelM": 4220,
-      "gustKph": 81,
+      "freezingLevelM": 4550,
+      "gustKph": 83.9,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 88
+    },
+    {
+      "time": "2026-12-05T21:00:00.000Z",
+      "temperatureC": 5.2,
+      "snowfallCm": 0,
+      "windKph": 18.6,
+      "windDirectionDeg": 322,
+      "freezingLevelM": 4630,
+      "gustKph": 90.7,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 89
+    },
+    {
+      "time": "2026-12-05T22:00:00.000Z",
+      "temperatureC": 6.3,
+      "snowfallCm": 0,
+      "windKph": 20.7,
+      "windDirectionDeg": 323,
+      "freezingLevelM": 4600,
+      "gustKph": 97.6,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 90
+    },
+    {
+      "time": "2026-12-05T23:00:00.000Z",
+      "temperatureC": 7.3,
+      "snowfallCm": 0,
+      "windKph": 22.3,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 4580,
+      "gustKph": 103.7,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 89
+    },
+    {
+      "time": "2026-12-06T00:00:00.000Z",
+      "temperatureC": 8,
+      "snowfallCm": 0,
+      "windKph": 23.1,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 4550,
+      "gustKph": 108.4,
       "rainMm": 0,
       "precipitationMm": 0,
       "cloudPct": 87
     },
     {
-      "time": "2026-12-05T18:00:00.000Z",
-      "temperatureC": 5.7,
+      "time": "2026-12-06T01:00:00.000Z",
+      "temperatureC": 8.5,
       "snowfallCm": 0,
-      "windKph": 15.5,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 4380,
-      "gustKph": 87.5,
+      "windKph": 23.1,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 4550,
+      "gustKph": 112,
       "rainMm": 0,
       "precipitationMm": 0,
-      "cloudPct": 96
+      "cloudPct": 81
     },
     {
-      "time": "2026-12-05T19:00:00.000Z",
-      "temperatureC": 6.6,
+      "time": "2026-12-06T02:00:00.000Z",
+      "temperatureC": 8.7,
       "snowfallCm": 0,
-      "windKph": 17.8,
-      "windDirectionDeg": 321,
+      "windKph": 22.2,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 4540,
+      "gustKph": 115.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 73
+    },
+    {
+      "time": "2026-12-06T03:00:00.000Z",
+      "temperatureC": 8.9,
+      "snowfallCm": 0,
+      "windKph": 20.9,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 4540,
+      "gustKph": 117.7,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 63
+    },
+    {
+      "time": "2026-12-06T04:00:00.000Z",
+      "temperatureC": 8.9,
+      "snowfallCm": 0,
+      "windKph": 19.4,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 4540,
+      "gustKph": 119.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 53
+    },
+    {
+      "time": "2026-12-06T05:00:00.000Z",
+      "temperatureC": 8.8,
+      "snowfallCm": 0,
+      "windKph": 17.9,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 4530,
+      "gustKph": 119.5,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 46
+    },
+    {
+      "time": "2026-12-06T06:00:00.000Z",
+      "temperatureC": 8.7,
+      "snowfallCm": 0,
+      "windKph": 16.5,
+      "windDirectionDeg": 324,
+      "freezingLevelM": 4530,
+      "gustKph": 118.4,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 44
+    },
+    {
+      "time": "2026-12-06T07:00:00.000Z",
+      "temperatureC": 8.4,
+      "snowfallCm": 0,
+      "windKph": 15.2,
+      "windDirectionDeg": 325,
       "freezingLevelM": 4490,
-      "gustKph": 94,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 98
+      "gustKph": 115.2,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 48
     },
     {
-      "time": "2026-12-05T20:00:00.000Z",
-      "temperatureC": 7.8,
+      "time": "2026-12-06T08:00:00.000Z",
+      "temperatureC": 7.9,
       "snowfallCm": 0,
-      "windKph": 20.5,
-      "windDirectionDeg": 321,
-      "freezingLevelM": 4600,
-      "gustKph": 101.5,
-      "rainMm": 0.1,
-      "precipitationMm": 0.1,
-      "cloudPct": 97
+      "windKph": 13.8,
+      "windDirectionDeg": 325,
+      "freezingLevelM": 4460,
+      "gustKph": 109.8,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 56
+    },
+    {
+      "time": "2026-12-06T09:00:00.000Z",
+      "temperatureC": 7.3,
+      "snowfallCm": 0,
+      "windKph": 12.5,
+      "windDirectionDeg": 327,
+      "freezingLevelM": 4420,
+      "gustKph": 103,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 67
+    },
+    {
+      "time": "2026-12-06T10:00:00.000Z",
+      "temperatureC": 6.7,
+      "snowfallCm": 0,
+      "windKph": 11.1,
+      "windDirectionDeg": 329,
+      "freezingLevelM": 4175,
+      "gustKph": 96.1,
+      "rainMm": 0,
+      "precipitationMm": 0,
+      "cloudPct": 79
     }
   ],
   "powderPolygons": [
     {
       "id": "forecast-001",
       "mode": "forecast",
-      "thresholdCm": 1,
-      "expectedSnowCm": 3,
-      "score": 0.31,
+      "thresholdCm": 5,
+      "expectedSnowCm": 8,
+      "score": 0.3,
       "reason": "Deposits behind terrain features across 6 active wind sectors.",
       "dominantFactor": "ridge shelter",
       "coordinates": [
         [
           [
-            171.525578,
-            -43.48224
-          ],
-          [
-            171.526561,
-            -43.481993
-          ],
-          [
-            171.5281,
-            -43.482546
-          ],
-          [
-            171.52964,
-            -43.482233
-          ],
-          [
-            171.530424,
-            -43.482527
-          ],
-          [
-            171.530676,
-            -43.4831
-          ],
-          [
-            171.52964,
-            -43.484267
-          ],
-          [
-            171.52887,
-            -43.484257
-          ],
-          [
-            171.528485,
-            -43.483947
-          ],
-          [
-            171.526946,
-            -43.484665
-          ],
-          [
-            171.525329,
-            -43.482814
+            171.524779,
+            -43.475072
           ],
           [
             171.525406,
-            -43.482399
+            -43.474854
+          ],
+          [
+            171.525791,
+            -43.475031
+          ],
+          [
+            171.526212,
+            -43.475932
+          ],
+          [
+            171.524869,
+            -43.477366
+          ],
+          [
+            171.524597,
+            -43.478226
+          ],
+          [
+            171.523614,
+            -43.478799
+          ],
+          [
+            171.523754,
+            -43.479946
+          ],
+          [
+            171.522711,
+            -43.480172
+          ],
+          [
+            171.522097,
+            -43.479659
+          ],
+          [
+            171.522252,
+            -43.478513
+          ],
+          [
+            171.522896,
+            -43.477652
+          ],
+          [
+            171.522326,
+            -43.477499
+          ],
+          [
+            171.521556,
+            -43.478169
+          ],
+          [
+            171.520984,
+            -43.477939
+          ],
+          [
+            171.521089,
+            -43.477652
+          ],
+          [
+            171.522711,
+            -43.475961
+          ],
+          [
+            171.524636,
+            -43.475146
           ]
         ]
       ]
@@ -3002,68 +3026,56 @@
     {
       "id": "forecast-002",
       "mode": "forecast",
-      "thresholdCm": 1,
-      "expectedSnowCm": 3,
-      "score": 0.21,
+      "thresholdCm": 5,
+      "expectedSnowCm": 7,
+      "score": 0.38,
       "reason": "Deposits behind terrain features across 6 active wind sectors.",
       "dominantFactor": "ridge shelter",
       "coordinates": [
         [
           [
-            171.529463,
-            -43.479946
+            171.525344,
+            -43.48224
+          ],
+          [
+            171.526946,
+            -43.482117
+          ],
+          [
+            171.5281,
+            -43.482776
           ],
           [
             171.530025,
-            -43.479682
+            -43.482459
           ],
           [
-            171.530795,
-            -43.479902
-          ],
-          [
-            171.533594,
-            -43.481667
-          ],
-          [
-            171.53383,
-            -43.481953
-          ],
-          [
-            171.53272,
-            -43.483554
-          ],
-          [
-            171.532118,
-            -43.483387
-          ],
-          [
-            171.531955,
-            -43.482814
-          ],
-          [
-            171.532789,
-            -43.481667
-          ],
-          [
-            171.53195,
-            -43.481018
-          ],
-          [
-            171.530795,
-            -43.481348
-          ],
-          [
-            171.52964,
-            -43.48128
-          ],
-          [
-            171.528994,
-            -43.480806
+            171.530512,
+            -43.4831
           ],
           [
             171.529255,
-            -43.480089
+            -43.484357
+          ],
+          [
+            171.5281,
+            -43.483703
+          ],
+          [
+            171.526946,
+            -43.484874
+          ],
+          [
+            171.526176,
+            -43.483951
+          ],
+          [
+            171.524974,
+            -43.483961
+          ],
+          [
+            171.525268,
+            -43.482527
           ]
         ]
       ]
@@ -3071,40 +3083,40 @@
     {
       "id": "forecast-003",
       "mode": "forecast",
-      "thresholdCm": 1,
-      "expectedSnowCm": 3,
-      "score": 0.25,
+      "thresholdCm": 5,
+      "expectedSnowCm": 9,
+      "score": 0.31,
       "reason": "Concave E-facing gully/bowl terrain that collects drifting snow.",
       "dominantFactor": "sheltered gully",
       "coordinates": [
         [
           [
-            171.527063,
+            171.527166,
             -43.472778
           ],
           [
-            171.530025,
-            -43.472774
+            171.531565,
+            -43.47279
           ],
           [
-            171.530961,
+            171.531936,
             -43.473065
           ],
           [
-            171.530965,
-            -43.473638
+            171.531565,
+            -43.473561
           ],
           [
             171.527715,
-            -43.474636
+            -43.474701
           ],
           [
-            171.527015,
-            -43.474211
+            171.526797,
+            -43.473925
           ],
           [
             171.526946,
-            -43.472945
+            -43.472937
           ]
         ]
       ]
@@ -3112,44 +3124,64 @@
     {
       "id": "forecast-004",
       "mode": "forecast",
-      "thresholdCm": 1,
-      "expectedSnowCm": 3,
-      "score": 0.28,
-      "reason": "Concave SE-facing gully/bowl terrain that collects drifting snow.",
-      "dominantFactor": "sheltered gully",
+      "thresholdCm": 5,
+      "expectedSnowCm": 7,
+      "score": 0.27,
+      "reason": "Deposits behind terrain features across 6 active wind sectors.",
+      "dominantFactor": "ridge shelter",
       "coordinates": [
         [
           [
-            171.531784,
-            -43.485394
+            171.529483,
+            -43.479946
           ],
           [
-            171.53272,
-            -43.485217
-          ],
-          [
-            171.533824,
-            -43.485968
-          ],
-          [
-            171.533874,
-            -43.486402
+            171.530025,
+            -43.479752
           ],
           [
             171.53195,
-            -43.487267
+            -43.480583
           ],
           [
-            171.53118,
-            -43.487185
+            171.53272,
+            -43.480112
           ],
           [
-            171.530428,
-            -43.486541
+            171.533763,
+            -43.481953
           ],
           [
-            171.531565,
-            -43.485503
+            171.53272,
+            -43.48325
+          ],
+          [
+            171.532263,
+            -43.4831
+          ],
+          [
+            171.532302,
+            -43.482527
+          ],
+          [
+            171.532945,
+            -43.481667
+          ],
+          [
+            171.53195,
+            -43.480941
+          ],
+          [
+            171.530025,
+            -43.481216
+          ],
+          [
+            171.529325,
+            -43.480806
+          ],
+          [
+            171.529331,
+            -43.480233
           ]
         ]
       ]
@@ -3157,40 +3189,48 @@
     {
       "id": "forecast-005",
       "mode": "forecast",
-      "thresholdCm": 1,
-      "expectedSnowCm": 3,
-      "score": 0.25,
-      "reason": "Concave SW-facing gully/bowl terrain that collects drifting snow.",
-      "dominantFactor": "sheltered gully",
+      "thresholdCm": 5,
+      "expectedSnowCm": 9,
+      "score": 0.3,
+      "reason": "Deposits behind terrain features across 6 active wind sectors.",
+      "dominantFactor": "ridge shelter",
       "coordinates": [
         [
           [
-            171.524936,
-            -43.475072
+            171.522063,
+            -43.472491
           ],
           [
-            171.525791,
-            -43.475151
+            171.523481,
+            -43.472315
           ],
           [
-            171.52623,
-            -43.475932
+            171.523919,
+            -43.472491
           ],
           [
-            171.525021,
-            -43.477003
+            171.522824,
+            -43.473351
           ],
           [
-            171.523096,
-            -43.476505
+            171.522711,
+            -43.474188
           ],
           [
-            171.5229,
-            -43.476219
+            171.521172,
+            -43.474706
           ],
           [
-            171.524636,
-            -43.475226
+            171.520696,
+            -43.474211
+          ],
+          [
+            171.520623,
+            -43.473065
+          ],
+          [
+            171.521941,
+            -43.472528
           ]
         ]
       ]
@@ -3198,44 +3238,36 @@
     {
       "id": "forecast-006",
       "mode": "forecast",
-      "thresholdCm": 1,
-      "expectedSnowCm": 3,
-      "score": 0.26,
+      "thresholdCm": 5,
+      "expectedSnowCm": 8,
+      "score": 0.38,
       "reason": "Concave SE-facing gully/bowl terrain that collects drifting snow.",
       "dominantFactor": "sheltered gully",
       "coordinates": [
         [
           [
-            171.530571,
-            -43.488262
+            171.532201,
+            -43.485394
           ],
           [
-            171.531007,
-            -43.488262
+            171.533105,
+            -43.485457
           ],
           [
-            171.531093,
-            -43.488548
+            171.533995,
+            -43.486254
           ],
           [
-            171.53041,
-            -43.489505
+            171.531565,
+            -43.487288
           ],
           [
-            171.52964,
-            -43.489955
+            171.530777,
+            -43.486541
           ],
           [
-            171.528237,
-            -43.489122
-          ],
-          [
-            171.52887,
-            -43.488557
-          ],
-          [
-            171.53041,
-            -43.488318
+            171.53195,
+            -43.485461
           ]
         ]
       ]
@@ -3243,52 +3275,40 @@
     {
       "id": "forecast-007",
       "mode": "forecast",
-      "thresholdCm": 2,
-      "expectedSnowCm": 3,
-      "score": 0.3,
-      "reason": "Deposits behind terrain features across 6 active wind sectors.",
-      "dominantFactor": "ridge shelter",
+      "thresholdCm": 5,
+      "expectedSnowCm": 7,
+      "score": 0.37,
+      "reason": "Concave E-facing gully/bowl terrain that collects drifting snow.",
+      "dominantFactor": "sheltered gully",
       "coordinates": [
         [
           [
-            171.529241,
-            -43.482527
+            171.528648,
+            -43.488835
           ],
           [
-            171.530303,
-            -43.482814
+            171.53041,
+            -43.488593
           ],
           [
-            171.529675,
-            -43.483961
+            171.530564,
+            -43.488835
           ],
           [
-            171.529255,
-            -43.484071
+            171.530254,
+            -43.489409
           ],
           [
-            171.5281,
-            -43.483567
-          ],
-          [
-            171.527331,
-            -43.484325
-          ],
-          [
-            171.526946,
-            -43.484294
-          ],
-          [
-            171.526663,
-            -43.483674
-          ],
-          [
-            171.527621,
-            -43.482814
+            171.52964,
+            -43.489682
           ],
           [
             171.52887,
-            -43.48263
+            -43.4896
+          ],
+          [
+            171.528485,
+            -43.489072
           ]
         ]
       ]
@@ -3296,36 +3316,36 @@
     {
       "id": "forecast-008",
       "mode": "forecast",
-      "thresholdCm": 2,
-      "expectedSnowCm": 3,
-      "score": 0.25,
-      "reason": "Deposits behind terrain features across 6 active wind sectors.",
-      "dominantFactor": "ridge shelter",
+      "thresholdCm": 5,
+      "expectedSnowCm": 9,
+      "score": 0.29,
+      "reason": "Concave E-facing gully/bowl terrain that collects drifting snow.",
+      "dominantFactor": "sheltered gully",
       "coordinates": [
         [
           [
-            171.527227,
-            -43.473065
+            171.528852,
+            -43.469624
           ],
           [
-            171.530025,
-            -43.473057
+            171.529255,
+            -43.469869
           ],
           [
-            171.530588,
-            -43.473351
+            171.529305,
+            -43.470484
           ],
           [
-            171.527715,
-            -43.474391
+            171.5281,
+            -43.471184
           ],
           [
-            171.527331,
-            -43.474184
+            171.527742,
+            -43.471057
           ],
           [
-            171.527091,
-            -43.473351
+            171.528591,
+            -43.46991
           ]
         ]
       ]
@@ -3333,36 +3353,32 @@
     {
       "id": "forecast-009",
       "mode": "forecast",
-      "thresholdCm": 2,
-      "expectedSnowCm": 3,
-      "score": 0.28,
-      "reason": "Concave SE-facing gully/bowl terrain that collects drifting snow.",
-      "dominantFactor": "sheltered gully",
+      "thresholdCm": 5,
+      "expectedSnowCm": 9,
+      "score": 0.29,
+      "reason": "Deposits behind terrain features across 6 active wind sectors.",
+      "dominantFactor": "ridge shelter",
       "coordinates": [
         [
           [
-            171.531816,
-            -43.485681
+            171.522876,
+            -43.469624
           ],
           [
-            171.53272,
-            -43.485522
+            171.524636,
+            -43.469889
           ],
           [
-            171.533364,
-            -43.485968
+            171.525079,
+            -43.470484
           ],
           [
-            171.531565,
-            -43.486957
+            171.524636,
+            -43.470608
           ],
           [
-            171.530836,
-            -43.486541
-          ],
-          [
-            171.531565,
-            -43.485806
+            171.522995,
+            -43.46991
           ]
         ]
       ]
@@ -3370,85 +3386,32 @@
     {
       "id": "forecast-010",
       "mode": "forecast",
-      "thresholdCm": 2,
-      "expectedSnowCm": 3,
-      "score": 0.25,
-      "reason": "Concave SW-facing gully/bowl terrain that collects drifting snow.",
-      "dominantFactor": "sheltered gully",
-      "coordinates": [
-        [
-          [
-            171.524865,
-            -43.475358
-          ],
-          [
-            171.525573,
-            -43.475358
-          ],
-          [
-            171.525896,
-            -43.475932
-          ],
-          [
-            171.525021,
-            -43.476742
-          ],
-          [
-            171.523616,
-            -43.476219
-          ],
-          [
-            171.52361,
-            -43.475932
-          ],
-          [
-            171.524636,
-            -43.475481
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "forecast-011",
-      "mode": "forecast",
-      "thresholdCm": 2,
-      "expectedSnowCm": 3,
-      "score": 0.3,
+      "thresholdCm": 5,
+      "expectedSnowCm": 7,
+      "score": 0.27,
       "reason": "Concave E-facing gully/bowl terrain that collects drifting snow.",
       "dominantFactor": "sheltered gully",
       "coordinates": [
         [
           [
-            171.529524,
-            -43.480233
+            171.528221,
+            -43.468477
           ],
           [
-            171.530025,
-            -43.479983
+            171.52887,
+            -43.468202
           ],
           [
-            171.53041,
-            -43.480107
+            171.529704,
+            -43.468763
           ],
           [
-            171.531273,
-            -43.48052
+            171.529255,
+            -43.46946
           ],
           [
-            171.5313,
-            -43.480806
-          ],
-          [
-            171.530025,
-            -43.481072
-          ],
-          [
-            171.529382,
-            -43.480806
-          ],
-          [
-            171.52938,
-            -43.48052
+            171.528353,
+            -43.468763
           ]
         ]
       ]
@@ -3456,45 +3419,31 @@
   ],
   "daily": [
     {
-      "date": "2026-11-29",
-      "snowfallCm": 0,
-      "precipMm": 0,
-      "rainMm": 0,
-      "tempMinC": 5.6,
-      "tempMaxC": 14.1,
-      "windMeanKph": 9,
-      "gustMaxKph": 64,
-      "windDirectionDeg": 330,
-      "cloudPct": 45,
-      "freezingLevelM": 4416,
-      "weatherCode": 2
-    },
-    {
       "date": "2026-11-30",
       "snowfallCm": 0,
-      "precipMm": 12.1,
-      "rainMm": 12.1,
-      "tempMinC": 5.3,
-      "tempMaxC": 9.7,
-      "windMeanKph": 21,
-      "gustMaxKph": 146,
-      "windDirectionDeg": 327,
-      "cloudPct": 90,
-      "freezingLevelM": 4308,
+      "precipMm": 12.3,
+      "rainMm": 12.3,
+      "tempMinC": 5,
+      "tempMaxC": 9.8,
+      "windMeanKph": 22,
+      "gustMaxKph": 157,
+      "windDirectionDeg": 323,
+      "cloudPct": 86,
+      "freezingLevelM": 4236,
       "weatherCode": 3
     },
     {
       "date": "2026-12-01",
-      "snowfallCm": 1,
-      "precipMm": 9.1,
-      "rainMm": 1.9,
-      "tempMinC": -1.1,
-      "tempMaxC": 7.3,
+      "snowfallCm": 2.9,
+      "precipMm": 19.8,
+      "rainMm": 4.9,
+      "tempMinC": -3.1,
+      "tempMaxC": 6.3,
       "windMeanKph": 7,
-      "gustMaxKph": 97,
-      "windDirectionDeg": 137,
-      "cloudPct": 54,
-      "freezingLevelM": 2135,
+      "gustMaxKph": 98,
+      "windDirectionDeg": 101,
+      "cloudPct": 80,
+      "freezingLevelM": 2090,
       "weatherCode": 51
     },
     {
@@ -3502,173 +3451,173 @@
       "snowfallCm": 0,
       "precipMm": 0,
       "rainMm": 0,
-      "tempMinC": -2.2,
-      "tempMaxC": 10.4,
-      "windMeanKph": 9,
-      "gustMaxKph": 53,
-      "windDirectionDeg": 325,
-      "cloudPct": 40,
-      "freezingLevelM": 2670,
-      "weatherCode": 2
+      "tempMinC": -4.5,
+      "tempMaxC": 9.8,
+      "windMeanKph": 10,
+      "gustMaxKph": 80,
+      "windDirectionDeg": 318,
+      "cloudPct": 67,
+      "freezingLevelM": 2704,
+      "weatherCode": 45
     },
     {
       "date": "2026-12-03",
       "snowfallCm": 0,
-      "precipMm": 2.6,
-      "rainMm": 2.6,
-      "tempMinC": 3.6,
-      "tempMaxC": 11.1,
+      "precipMm": 3,
+      "rainMm": 2.7,
+      "tempMinC": 4.2,
+      "tempMaxC": 12.3,
       "windMeanKph": 17,
       "gustMaxKph": 130,
-      "windDirectionDeg": 323,
-      "cloudPct": 91,
-      "freezingLevelM": 3625,
-      "weatherCode": 51
+      "windDirectionDeg": 320,
+      "cloudPct": 89,
+      "freezingLevelM": 3701,
+      "weatherCode": 3
     },
     {
       "date": "2026-12-04",
       "snowfallCm": 0,
-      "precipMm": 2.6,
-      "rainMm": 2.6,
-      "tempMinC": 6.7,
-      "tempMaxC": 13.4,
-      "windMeanKph": 15,
+      "precipMm": 12.1,
+      "rainMm": 12.1,
+      "tempMinC": 7.1,
+      "tempMaxC": 12.1,
+      "windMeanKph": 18,
       "gustMaxKph": 120,
-      "windDirectionDeg": 322,
-      "cloudPct": 92,
-      "freezingLevelM": 4033,
+      "windDirectionDeg": 324,
+      "cloudPct": 96,
+      "freezingLevelM": 3625,
       "weatherCode": 51
     },
     {
       "date": "2026-12-05",
       "snowfallCm": 0,
-      "precipMm": 5.6,
-      "rainMm": 5.6,
-      "tempMinC": 5.9,
-      "tempMaxC": 14,
-      "windMeanKph": 14,
-      "gustMaxKph": 121,
-      "windDirectionDeg": 322,
-      "cloudPct": 58,
-      "freezingLevelM": 3286,
+      "precipMm": 5.7,
+      "rainMm": 5.7,
+      "tempMinC": 4.7,
+      "tempMaxC": 13.3,
+      "windMeanKph": 13,
+      "gustMaxKph": 130,
+      "windDirectionDeg": 314,
+      "cloudPct": 77,
+      "freezingLevelM": 3578,
       "weatherCode": 51
     },
     {
       "date": "2026-12-06",
       "snowfallCm": 0,
-      "precipMm": 0.6,
-      "rainMm": 0.6,
-      "tempMinC": 3.7,
-      "tempMaxC": 12.1,
-      "windMeanKph": 17,
-      "gustMaxKph": 133,
-      "windDirectionDeg": 322,
-      "cloudPct": 57,
-      "freezingLevelM": 4092,
-      "weatherCode": 1
+      "precipMm": 0,
+      "rainMm": 0,
+      "tempMinC": 1.5,
+      "tempMaxC": 8.9,
+      "windMeanKph": 15,
+      "gustMaxKph": 120,
+      "windDirectionDeg": 324,
+      "cloudPct": 70,
+      "freezingLevelM": 4418,
+      "weatherCode": 2
     },
     {
       "date": "2026-12-07",
       "snowfallCm": 0,
-      "precipMm": 0,
-      "rainMm": 0,
-      "tempMinC": 2.5,
+      "precipMm": 13.8,
+      "rainMm": 13.8,
+      "tempMinC": 4.4,
       "tempMaxC": 9.6,
       "windMeanKph": 11,
-      "gustMaxKph": 97,
-      "windDirectionDeg": 322,
-      "cloudPct": 46,
-      "freezingLevelM": 3152,
-      "weatherCode": 0
+      "gustMaxKph": 130,
+      "windDirectionDeg": 329,
+      "cloudPct": 96,
+      "freezingLevelM": 2877,
+      "weatherCode": 51
     },
     {
       "date": "2026-12-08",
       "snowfallCm": 0,
-      "precipMm": 9,
-      "rainMm": 1.8,
-      "tempMinC": 0,
-      "tempMaxC": 5.4,
-      "windMeanKph": 3,
-      "gustMaxKph": 79,
-      "windDirectionDeg": 324,
-      "cloudPct": 37,
-      "freezingLevelM": 1794,
-      "weatherCode": 51
+      "precipMm": 6.6,
+      "rainMm": 6.6,
+      "tempMinC": 0.8,
+      "tempMaxC": 7.9,
+      "windMeanKph": 4,
+      "gustMaxKph": 129,
+      "windDirectionDeg": 282,
+      "cloudPct": 35,
+      "freezingLevelM": 1920,
+      "weatherCode": 0
     },
     {
       "date": "2026-12-09",
       "snowfallCm": 0,
-      "precipMm": 0.4,
-      "rainMm": 0.4,
-      "tempMinC": -1,
-      "tempMaxC": 6.1,
-      "windMeanKph": 13,
-      "gustMaxKph": 118,
-      "windDirectionDeg": 332,
-      "cloudPct": 84,
-      "freezingLevelM": 1630,
+      "precipMm": 4.4,
+      "rainMm": 4.4,
+      "tempMinC": 0,
+      "tempMaxC": 9.3,
+      "windMeanKph": 11,
+      "gustMaxKph": 121,
+      "windDirectionDeg": 335,
+      "cloudPct": 96,
+      "freezingLevelM": 2039,
       "weatherCode": 3
     },
     {
       "date": "2026-12-10",
       "snowfallCm": 0,
-      "precipMm": 36.6,
-      "rainMm": 36,
-      "tempMinC": 3.7,
-      "tempMaxC": 9.8,
-      "windMeanKph": 23,
-      "gustMaxKph": 160,
-      "windDirectionDeg": 328,
-      "cloudPct": 97,
-      "freezingLevelM": 2166,
-      "weatherCode": 51
+      "precipMm": 57.4,
+      "rainMm": 56.2,
+      "tempMinC": 5.2,
+      "tempMaxC": 9.2,
+      "windMeanKph": 24,
+      "gustMaxKph": 172,
+      "windDirectionDeg": 329,
+      "cloudPct": 91,
+      "freezingLevelM": 2090,
+      "weatherCode": 63
     },
     {
       "date": "2026-12-11",
       "snowfallCm": 0,
-      "precipMm": 4.4,
-      "rainMm": 3.8,
-      "tempMinC": 0.9,
-      "tempMaxC": 7.8,
-      "windMeanKph": 19,
-      "gustMaxKph": 135,
-      "windDirectionDeg": 312,
-      "cloudPct": 64,
-      "freezingLevelM": 2927,
+      "precipMm": 8.4,
+      "rainMm": 8.4,
+      "tempMinC": 1.9,
+      "tempMaxC": 9,
+      "windMeanKph": 20,
+      "gustMaxKph": 120,
+      "windDirectionDeg": 328,
+      "cloudPct": 52,
+      "freezingLevelM": 3716,
       "weatherCode": 51
     },
     {
       "date": "2026-12-12",
       "snowfallCm": 0,
-      "precipMm": 0,
-      "rainMm": 0,
-      "tempMinC": 0,
-      "tempMaxC": 5.6,
-      "windMeanKph": 14,
-      "gustMaxKph": 97,
-      "windDirectionDeg": 311,
-      "cloudPct": 43,
-      "freezingLevelM": 2832,
-      "weatherCode": 0
+      "precipMm": 4.2,
+      "rainMm": 3,
+      "tempMinC": 0.2,
+      "tempMaxC": 6.2,
+      "windMeanKph": 11,
+      "gustMaxKph": 91,
+      "windDirectionDeg": 322,
+      "cloudPct": 62,
+      "freezingLevelM": 2387,
+      "weatherCode": 51
     }
   ],
   "ensemble": {
     "source": "Open-Meteo Ensemble API",
     "model": "gfs_seamless",
-    "generatedAt": "2026-11-28T20:54:47.254Z",
-    "windowStartAt": "2026-11-28T20:00:00.000Z",
-    "windowEndAt": "2026-12-01T19:00:00.000Z",
+    "generatedAt": "2026-11-29T10:22:17.397Z",
+    "windowStartAt": "2026-11-29T10:00:00.000Z",
+    "windowEndAt": "2026-12-02T09:00:00.000Z",
     "windowHours": 72,
     "memberCount": 31,
     "snowfallCm": {
       "p10": 0,
       "p50": 0,
-      "p90": 0.2,
-      "mean": 0.1
+      "p90": 3.3,
+      "mean": 1
     },
     "probabilityPct": {
-      "atLeast1Cm": 3.2,
-      "atLeast5Cm": 0,
+      "atLeast1Cm": 32.3,
+      "atLeast5Cm": 6.5,
       "atLeast10Cm": 0
     }
   }
